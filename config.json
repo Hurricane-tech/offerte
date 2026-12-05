@@ -1,0 +1,23 @@
+{
+  "site_title": "Offerte Tech & Maker",
+  "site_tagline": "Hardware, videogiochi PC/Xbox, programmazione, elettronica e fai da te. Le offerte che valgono, ogni giorno.",
+  "telegram_channel_url": "https://t.me/Hurricane_tech",
+  "amazon_domain": "www.amazon.it",
+  "max_radar_posts_per_run": 4,
+  "max_site_items": 150,
+  "deal_words": ["offert", "sconto", "scont", "minimo storico", "prezzo", "risparmi", "a soli", "coupon", "€", "euro", "promo", "black friday", "cyber monday"],
+  "feeds": [
+    {"name": "HDblog", "url": "https://www.hdblog.it/rss/"},
+    {"name": "SpazioGames", "url": "https://www.spaziogames.it/feed"},
+    {"name": "Tom's Hardware", "url": "https://www.tomshw.it/feed"}
+  ],
+  "niches": {
+    "hardware": {"label": "Hardware PC", "emoji": "🖥️", "keywords": ["ssd", "nvme", "ram", "ddr5", "scheda video", "gpu", "rtx", "radeon", "ryzen", "processore", "cpu", "scheda madre", "alimentatore", "monitor", "tastiera", "mouse", "cuffie", "webcam", "router"]},
+    "gaming": {"label": "Giochi PC & Xbox", "emoji": "🎮", "keywords": ["xbox", "game pass", "steam", "pc gaming", "gaming", "controller", "gamepad", "giochi pc", "epic games", "gog"]},
+    "programmazione": {"label": "Programmazione", "emoji": "💻", "keywords": ["programmazione", "linguaggio c", "libro", "libri", "kindle", "udemy", "corso", "ebook", "humble bundle"]},
+    "fai-da-te": {"label": "Fai da te", "emoji": "🔧", "keywords": ["trapano", "avvitatore", "utensil", "bricolage", "makita", "bosch", "dewalt", "saldatore", "multimetro", "stampante 3d", "cacciavit", "kit attrezzi", "seghetto"]},
+    "maker": {"label": "Elettronica & Maker", "emoji": "🔌", "keywords": ["arduino", "raspberry", "esp32", "microcontroll", "sensore", "breadboard", "stampa 3d", "filamento", "pla"]},
+    "domotica": {"label": "Domotica", "emoji": "🏠", "keywords": ["home assistant", "zigbee", "presa smart", "prese smart", "switchbot", "smart home", "domotica", "shelly", "sonoff", "tapo", "lampadina smart"]},
+    "nas": {"label": "NAS & Storage", "emoji": "💾", "keywords": ["nas", "synology", "qnap", "hard disk", "hdd", "ssd esterno", "microsd", "chiavetta usb"]}
+  }
+}
