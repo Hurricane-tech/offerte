@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offerte Tech &amp; Maker</title>
+<meta name="description" content="Hardware, videogiochi PC/Xbox, programmazione, elettronica e fai da te. Le offerte che valgono, ogni giorno.">
+<style>
+:root{--bg:#0f1115;--card:#181b22;--txt:#e8eaee;--mut:#8b93a3;--acc:#4f9dff;--brd:#262b36}
+@media(prefers-color-scheme:light){:root{--bg:#f6f7f9;--card:#fff;--txt:#14161a;--mut:#5d6575;--acc:#0b63d6;--brd:#e1e4ea}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--txt)}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.6rem;margin:.2em 0}.tag{color:var(--mut);margin:0 0 14px}
+.tg{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;font-weight:600;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{border:1px solid var(--brd);background:var(--card);color:var(--txt);padding:6px 12px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--card);border:1px solid var(--brd);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.card h2{font-size:1.05rem;margin:.3em 0 .5em}.meta{color:var(--mut);font-size:.82rem}.note{margin:.2em 0 .7em;color:var(--mut)}
+.btn{color:var(--acc);font-weight:600;text-decoration:none}.btn:hover{text-decoration:underline}
+.empty,footer{color:var(--mut);font-size:.85rem}footer{margin-top:30px;border-top:1px solid var(--brd);padding-top:14px}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Offerte Tech &amp; Maker</h1>
+<p class="tag">Hardware, videogiochi PC/Xbox, programmazione, elettronica e fai da te. Le offerte che valgono, ogni giorno.</p>
+<a class="tg" href="https://t.me/Hurricane_tech" rel="noopener">📲 Iscriviti al canale Telegram</a>
+<div class="chips"><button class="chip on" data-n="all">Tutte</button><button class="chip" data-n="hardware">🖥️ Hardware PC</button><button class="chip" data-n="gaming">🎮 Giochi PC &amp; Xbox</button><button class="chip" data-n="programmazione">💻 Programmazione</button><button class="chip" data-n="fai-da-te">🔧 Fai da te</button><button class="chip" data-n="maker">🔌 Elettronica &amp; Maker</button><button class="chip" data-n="domotica">🏠 Domotica</button><button class="chip" data-n="nas">💾 NAS &amp; Storage</button></div>
+<main id="list"><p class="empty">Nessuna offerta ancora: torna presto.</p></main>
+<footer>In qualità di Affiliato Amazon ricevo un guadagno dagli acquisti idonei. I link alle offerte Amazon sono link affiliati: per te il prezzo non cambia.<br>Le offerte "da fonte" rimandano all'articolo originale della testata indicata. Prezzi e disponibilità possono cambiare: verifica sempre sul sito del venditore.</footer>
+</div>
+<script>
+document.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){
+ document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+ var n=b.dataset.n;document.querySelectorAll('.card').forEach(function(c){c.style.display=(n==='all'||c.dataset.n===n)?'':'none'});
+}});
+</script>
+</body></html>
