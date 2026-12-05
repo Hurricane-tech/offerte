@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "radar:6b487242e4dbb6bb",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Corsair MP600 PRO LPX 4TB, il 35% di sconto per una libreria più ampia",
+  "url": "https://www.spaziogames.it/offerte/corsair-mp600-pro-lpx-4tb-il-35-di-sconto-per-una-libreria-piu-ampia",
+  "source": "SpazioGames",
+  "date": "2026-12-05T13:07:00+01:00"
+ },
+ {
+  "id": "radar:40dd0792f61a364e",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "SwitchBot Lock Pro apre con l’impronta, tastiera inclusa a 168€",
+  "url": "https://www.tomshw.it/altro/switchbot-lock-pro-apre-con-limpronta-tastiera-inclusa-a-168eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-05T13:18:00+01:00"
+ },
+ {
+  "id": "radar:2200a00e44d6d868",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "HyperX Cloud Alpha al -50%, giochi su PC e console con meno di 50€",
+  "url": "https://www.spaziogames.it/articoli/hyperx-cloud-alpha-al-50-giochi-su-pc-e-console-con-meno-di-50eur",
+  "source": "SpazioGames",
+  "date": "2026-12-05T14:02:00+01:00"
+ },
+ {
+  "id": "radar:52f4167aba2f93f4",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Internet nella seconda casa con il router 4G TP-Link a 44,99€",
+  "url": "https://www.tomshw.it/hardware/internet-nella-seconda-casa-con-il-router-4g-tp-link-a-4499eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-05T16:18:00+01:00"
+ }
+]
