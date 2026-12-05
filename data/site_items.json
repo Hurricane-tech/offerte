@@ -1,5 +1,73 @@
 [
  {
+  "id": "radar:07aeed6d66dc5c4a",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Euro Truck Simulator 2, camion e consegne a soli 10€ con il -50%",
+  "url": "https://www.spaziogames.it/offerte/euro-truck-simulator-2-camion-e-consegne-a-soli-10eur-con-il-50",
+  "source": "SpazioGames",
+  "date": "2026-12-05T11:37:00+01:00"
+ },
+ {
+  "id": "radar:8c6701047e2c8e3c",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "Il Bosch Professional da 215 Nm costa 109,16€ e completa il tuo kit 18V",
+  "url": "https://www.tomshw.it/altro/il-bosch-professional-da-215-nm-costa-10916eur-e-completa-il-tuo-kit-18v",
+  "source": "Tom's Hardware",
+  "date": "2026-12-05T12:18:00+01:00"
+ },
+ {
+  "id": "asin:B0BZ5KJDFN",
+  "kind": "amazon",
+  "niche": "gaming",
+  "title": "Konix Pac-Man - tappetino mouse gaming 32x27 cm",
+  "note": "Superficie in silicone ultrasottile per il mouse",
+  "url": "https://www.amazon.it/dp/B0BZ5KJDFN?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-05T16:05:23.171310+00:00"
+ },
+ {
+  "id": "asin:B09BTB3ZHH",
+  "kind": "amazon",
+  "niche": "fai-da-te",
+  "title": "Klein Tools VDV826-704 - 50 connettori RJ45 CAT6A",
+  "note": "Connettori pass-through per il cablaggio di rete fai da te",
+  "url": "https://www.amazon.it/dp/B09BTB3ZHH?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-05T16:05:23.171306+00:00"
+ },
+ {
+  "id": "asin:B0HD81H4N9",
+  "kind": "amazon",
+  "niche": "nas",
+  "title": "APC Easy UPS 650 VA - gruppo di continuita",
+  "note": "Protegge NAS e PC da blackout e sbalzi di tensione",
+  "url": "https://www.amazon.it/dp/B0HD81H4N9?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-05T16:05:23.171301+00:00"
+ },
+ {
+  "id": "asin:B0GL6WZ4F2",
+  "kind": "amazon",
+  "niche": "hardware",
+  "title": "Antec Vortex View 360 - raffreddamento a liquido AIO",
+  "note": "Dissipatore AIO da 360 mm con schermo IPS integrato",
+  "url": "https://www.amazon.it/dp/B0GL6WZ4F2?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-05T16:05:23.171295+00:00"
+ },
+ {
+  "id": "asin:B01LYJL27D",
+  "kind": "amazon",
+  "niche": "hardware",
+  "title": "Thermaltake Riing 14 RGB - kit da 3 ventole",
+  "note": "Tre ventole RGB da 140 mm per il tuo case",
+  "url": "https://www.amazon.it/dp/B01LYJL27D?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-05T16:05:23.171270+00:00"
+ },
+ {
   "id": "radar:6b487242e4dbb6bb",
   "kind": "radar",
   "niche": "hardware",
