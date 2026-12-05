@@ -1,6 +1,6 @@
 # Offerte Tech & Maker
 
-Canale Telegram + sito statico di offerte (hardware, giochi PC/Xbox, programmazione, elettronica, fai da te, domotica, NAS).
+Canale Telegram + sito statico di offerte (hardware, giochi PC/Xbox, elettronica, fai da te, domotica, NAS).
 Gira gratis su GitHub Actions e il sito è su GitHub Pages.
 
 ## Come funziona
