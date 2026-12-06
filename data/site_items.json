@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:bcc224cfd2e24990",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Insta360 Link 2 ti segue mentre presenti, in 4K a 169€",
+  "url": "https://www.tomshw.it/altro/insta360-link-2-ti-segue-mentre-presenti-in-4k-a-169eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-06T19:18:00+01:00"
+ },
+ {
+  "id": "radar:41e9e24ea049cc70",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Corsair K55 CORE RGB, giochi e scrivi con tasti silenziosi a 39,99€",
+  "url": "https://www.spaziogames.it/articoli/corsair-k55-core-rgb-giochi-e-scrivi-con-tasti-silenziosi-a-3999eur",
+  "source": "SpazioGames",
+  "date": "2026-12-06T20:32:00+01:00"
+ },
+ {
+  "id": "radar:554beca1b6665b01",
+  "kind": "radar",
+  "niche": "maker",
+  "title": "Creality K2 Pro Combo a 749€, prototipi grandi e stampa 3D multicolore",
+  "url": "https://www.tomshw.it/hardware/creality-k2-pro-combo-a-749eur-prototipi-grandi-e-stampa-3d-multicolore",
+  "source": "Tom's Hardware",
+  "date": "2026-12-06T21:18:00+01:00"
+ },
+ {
+  "id": "radar:78aacb5506c5b44e",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Marvel's Spider-Man 2, azione in solitaria al 50% in meno e a soli 30€",
+  "url": "https://www.spaziogames.it/offerte/marvels-spider-man-2-azione-in-solitaria-al-50-in-meno-e-a-soli-30eur",
+  "source": "SpazioGames",
+  "date": "2026-12-06T21:37:00+01:00"
+ },
+ {
   "id": "radar:c994477518113024",
   "kind": "radar",
   "niche": "hardware",
