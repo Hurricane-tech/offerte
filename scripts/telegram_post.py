@@ -10,7 +10,7 @@ DISCLOSURE = "Link affiliati: in qualità di Affiliato Amazon ricevo un guadagno
 
 def format_message(item, cfg):
     n = cfg["niches"].get(item["niche"], {})
-    tag = f"{n.get('emoji', '')} #{item['niche'].replace('-', '_')}".strip()
+    tag = f"{n.get('emoji', '')} #{item['niche'].replace('-', '_')} #HurricaneTech".strip()
     title = html.escape(item["title"])
     url = html.escape(item["url"], quote=True)
     if item["kind"] == "amazon":
