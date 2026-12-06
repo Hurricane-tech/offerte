@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:c994477518113024",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Turtle Beach Recon 70 a soli 24,99€: chat su PC, Xbox e PlayStation",
+  "url": "https://www.tomshw.it/hardware/turtle-beach-recon-70-a-soli-2499eur-chat-su-pc-xbox-e-playstation",
+  "source": "Tom's Hardware",
+  "date": "2026-12-06T12:19:00+01:00"
+ },
+ {
+  "id": "radar:eb6cc146811cc28b",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Corsair MP600 CORE XT, più spazio ai giochi con 1 TB e il 33% di sconto",
+  "url": "https://www.spaziogames.it/offerte/corsair-mp600-core-xt-piu-spazio-ai-giochi-con-1-tb-e-il-33-di-sconto",
+  "source": "SpazioGames",
+  "date": "2026-12-06T13:07:00+01:00"
+ },
+ {
+  "id": "radar:588fafc4bbcee8e7",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "DJI Power 1000 V2 include il pannello a 857€ e alimenta anche gli utensili",
+  "url": "https://www.tomshw.it/altro/dji-power-1000-v2-include-il-pannello-a-857eur-e-alimenta-anche-gli-utensili",
+  "source": "Tom's Hardware",
+  "date": "2026-12-06T14:18:00+01:00"
+ },
+ {
+  "id": "radar:8a8b9e4245393c83",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "Bosch GSR 12V-15, due batterie e 39 accessori a 140€ per iniziare attrezzati",
+  "url": "https://www.tomshw.it/altro/bosch-gsr-12v-15-due-batterie-e-39-accessori-a-140eur-per-iniziare-attrezzati",
+  "source": "Tom's Hardware",
+  "date": "2026-12-06T16:18:00+01:00"
+ },
+ {
   "id": "radar:4c68c8fe42c20cc1",
   "kind": "radar",
   "niche": "gaming",
