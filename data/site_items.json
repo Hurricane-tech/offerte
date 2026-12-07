@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:d4aa89921dcecefc",
+  "kind": "radar",
+  "niche": "nas",
+  "title": "UGREEN NASync DH4300 Plus da 439,99€ a 309,99€: foto e video senza canone",
+  "url": "https://www.tomshw.it/hardware/ugreen-nasync-dh4300-plus-da-43999eur-a-30999eur-foto-e-video-senza-canone",
+  "source": "Tom's Hardware",
+  "date": "2026-12-07T16:18:00+01:00"
+ },
+ {
+  "id": "radar:90adc575ab1949e4",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Assetto Corsa Rally al 40% in meno, a soli 18€ metti alla prova la tua guida",
+  "url": "https://www.spaziogames.it/offerte/assetto-corsa-rally-al-40-in-meno-a-soli-18eur-metti-alla-prova-la-tua-guida",
+  "source": "SpazioGames",
+  "date": "2026-12-07T17:38:00+01:00"
+ },
+ {
+  "id": "radar:ad9fdba07caff61b",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Logitech G213 + G203 al -49%, tastiera e mouse per giocare a soli 53,73€",
+  "url": "https://www.tomshw.it/hardware/logitech-g213-g203-al-49-tastiera-e-mouse-per-giocare-a-soli-5373eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-07T18:18:00+01:00"
+ },
+ {
+  "id": "radar:3ebcdb73939ae366",
+  "kind": "radar",
+  "niche": "domotica",
+  "title": "SONOFF Dongle Plus costa 21,67€ e porta Zigbee su Home Assistant",
+  "url": "https://www.tomshw.it/altro/sonoff-dongle-plus-costa-2167eur-e-porta-zigbee-su-home-assistant",
+  "source": "Tom's Hardware",
+  "date": "2026-12-07T19:18:00+01:00"
+ },
+ {
   "id": "radar:bcc224cfd2e24990",
   "kind": "radar",
   "niche": "hardware",
