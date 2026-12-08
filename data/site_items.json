@@ -1,5 +1,23 @@
 [
  {
+  "id": "radar:4f14316919765c5f",
+  "kind": "radar",
+  "niche": "maker",
+  "title": "Radxa sfida Raspberry Pi CM5 con più potenza per l'IA e un prezzo basso",
+  "url": "https://www.tomshw.it/hardware/radxa-cm-a7-sfida-raspberry-pi-cm5-puoi-riusare-la-scheda-io",
+  "source": "Tom's Hardware",
+  "date": "2026-12-07T20:20:00+01:00"
+ },
+ {
+  "id": "radar:70231d43f277b179",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "The Sims 4 Cani & Gatti al -69%, curi e cresci gli animali a soli 12€",
+  "url": "https://www.spaziogames.it/offerte/the-sims-4-cani-gatti-al-69-curi-e-cresci-gli-animali-a-soli-12eur",
+  "source": "SpazioGames",
+  "date": "2026-12-07T21:38:00+01:00"
+ },
+ {
   "id": "radar:d4aa89921dcecefc",
   "kind": "radar",
   "niche": "nas",
