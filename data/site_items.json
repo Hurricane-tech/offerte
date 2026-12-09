@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:2b69153e94621fe8",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "SteelSeries Apex Pro TKL Wireless Gen 3 a 246€, più controllo negli FPS",
+  "url": "https://www.tomshw.it/hardware/steelseries-apex-pro-tkl-wireless-gen-3-a-246eur-piu-controllo-negli-fps",
+  "source": "Tom's Hardware",
+  "date": "2026-12-08T19:48:00+01:00"
+ },
+ {
+  "id": "radar:b8ff95ba93e93577",
+  "kind": "radar",
+  "niche": "maker",
+  "title": "Anycubic Photon P1 a 499,99€, il minimo di sempre per chi stampa miniature",
+  "url": "https://www.tomshw.it/hardware/anycubic-photon-p1-a-49999eur-il-minimo-di-sempre-per-chi-stampa-miniature",
+  "source": "Tom's Hardware",
+  "date": "2026-12-08T20:48:00+01:00"
+ },
+ {
+  "id": "radar:2a8a499ed4cf026c",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Hearts of Iron IV al -78%: a soli 13€ decidi cosa produrre e dove attaccare",
+  "url": "https://www.spaziogames.it/offerte/hearts-of-iron-iv-al-78-a-soli-13eur-decidi-cosa-produrre-e-dove-attaccare",
+  "source": "SpazioGames",
+  "date": "2026-12-08T21:38:00+01:00"
+ },
+ {
+  "id": "radar:288dd0bfc611d026",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "ASUS TUF da 200 Hz, bastano 109€ per una postazione da FPS",
+  "url": "https://www.tomshw.it/hardware/asus-tuf-da-200-hz-bastano-109eur-per-una-postazione-da-fps",
+  "source": "Tom's Hardware",
+  "date": "2026-12-08T22:17:00+01:00"
+ },
+ {
   "id": "radar:f52b855ecd45bea9",
   "kind": "radar",
   "niche": "gaming",
