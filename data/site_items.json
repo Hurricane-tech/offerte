@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:0543b642e3236cd0",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "ASUS ROG Strix G16 a 2.449€ fa sul serio con gli AAA e gli FPS",
+  "url": "https://www.spaziogames.it/articoli/asus-rog-strix-g16-a-2449eur-fa-sul-serio-con-gli-aaa-e-gli-fps",
+  "source": "SpazioGames",
+  "date": "2026-12-10T20:03:00+01:00"
+ },
+ {
+  "id": "radar:0cc5e5d33d3f50ce",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "L'Europa scende sotto il 30% della produzione mondiale di macchine utensili",
+  "url": "https://www.tomshw.it/business/leuropa-scende-sotto-il-30-della-produzione-mondiale-di-macchine-utensili",
+  "source": "Tom's Hardware",
+  "date": "2026-12-10T20:37:58+01:00"
+ },
+ {
+  "id": "radar:da9e0a8a591292a7",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Disney Dreamlight Valley al -52%: a soli 25€ vivi con Pooh in Honeyglow Woods",
+  "url": "https://www.spaziogames.it/offerte/disney-dreamlight-valley-al-52-a-soli-25eur-vivi-con-pooh-in-honeyglow-woods",
+  "source": "SpazioGames",
+  "date": "2026-12-10T21:39:00+01:00"
+ },
+ {
+  "id": "radar:3e46134382d581a6",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Logitech MK950 passa tra tre dispositivi e costa 70,49€ con mouse incluso",
+  "url": "https://www.spaziogames.it/articoli/logitech-mk950-passa-tra-tre-dispositivi-e-costa-7049eur-con-mouse-incluso",
+  "source": "SpazioGames",
+  "date": "2026-12-10T22:03:00+01:00"
+ },
+ {
   "id": "radar:fce3087a9cc1ec52",
   "kind": "radar",
   "niche": "gaming",
