@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:04a27d922045d80b",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Con 8BitDo Lite 2 giochi senza fili su Switch e Android a 34,99€",
+  "url": "https://www.spaziogames.it/articoli/con-8bitdo-lite-2-giochi-senza-fili-su-switch-e-android-a-3499eur",
+  "source": "SpazioGames",
+  "date": "2026-12-12T18:03:00+01:00"
+ },
+ {
+  "id": "radar:3ed56751ab73dcee",
+  "kind": "radar",
+  "niche": "nas",
+  "title": "Arlo SmartHub salva i video su USB e costa 84,99€ su Amazon",
+  "url": "https://www.tomshw.it/altro/arlo-smarthub-salva-i-video-su-usb-e-costa-8499eur-su-amazon",
+  "source": "Tom's Hardware",
+  "date": "2026-12-12T19:18:00+01:00"
+ },
+ {
+  "id": "radar:eacae6fd627e4b7c",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "The Witcher 3 scontatissimo al 71%, esplori un mondo fantasy in solitaria",
+  "url": "https://www.spaziogames.it/offerte/the-witcher-3-scontatissimo-al-71-esplori-un-mondo-fantasy-in-solitaria",
+  "source": "SpazioGames",
+  "date": "2026-12-12T21:39:00+01:00"
+ },
+ {
+  "id": "radar:1c3291487ff4803e",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Logitech G413 SE al -44%: una meccanica da gaming a soli 44,59€",
+  "url": "https://www.spaziogames.it/articoli/logitech-g413-se-al-44-una-meccanica-da-gaming-a-soli-4459eur",
+  "source": "SpazioGames",
+  "date": "2026-12-12T22:02:00+01:00"
+ },
+ {
   "id": "radar:b7dd7b7e66058c5b",
   "kind": "radar",
   "niche": "hardware",
