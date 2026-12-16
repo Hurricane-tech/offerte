@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:adc79022ac8deaab",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "MSI FORGE GK320 a 34,99€ e cambi gli switch senza saldare",
+  "url": "https://www.spaziogames.it/articoli/msi-forge-gk320-a-3499eur-e-cambi-gli-switch-senza-saldare",
+  "source": "SpazioGames",
+  "date": "2026-12-16T16:32:00+01:00"
+ },
+ {
+  "id": "radar:6e490820a3c7cdd1",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Motorola Razr Flex: svelati prezzo e specifiche prima del CES",
+  "url": "https://www.tomshw.it/smartphone/motorola-razr-flex-da-256-gb-spunta-su-fnac-francia-a-1799-euro",
+  "source": "Tom's Hardware",
+  "date": "2026-12-16T16:40:00+01:00"
+ },
+ {
+  "id": "radar:129f7bcb27db259b",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Xiaomi Smart Band 10 Pro in offerta: 78,42€ con GPS",
+  "url": "https://www.tomshw.it/offerte/xiaomi-smart-band-10-pro-in-offerta-7842eur-con-gps",
+  "source": "Tom's Hardware",
+  "date": "2026-12-16T17:18:49+01:00"
+ },
+ {
+  "id": "radar:6479eb49082d4475",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Abyssal Lapidary, a soli 12€ gestisci una metropoli gotica sotterranea",
+  "url": "https://www.spaziogames.it/offerte/abyssal-lapidary-a-soli-12eur-gestisci-una-metropoli-gotica-sotterranea",
+  "source": "SpazioGames",
+  "date": "2026-12-16T17:37:00+01:00"
+ },
+ {
   "id": "radar:d7db7cddcf01ed82",
   "kind": "radar",
   "niche": "hardware",
