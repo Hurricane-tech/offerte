@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:a1a007fcd19338a2",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Razer BlackWidow V3 Tenkeyless a 95,99€, più spazio per muovere il mouse",
+  "url": "https://www.tomshw.it/hardware/razer-blackwidow-v3-tenkeyless-a-9599eur-piu-spazio-per-muovere-il-mouse",
+  "source": "Tom's Hardware",
+  "date": "2026-12-21T18:18:00+01:00"
+ },
+ {
+  "id": "radar:0f58aeddd213c996",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "DJI Avata 360 con visore e tre batterie a 868€, il minimo di sempre",
+  "url": "https://www.tomshw.it/altro/dji-avata-360-con-visore-e-tre-batterie-a-868eur-il-minimo-di-sempre",
+  "source": "Tom's Hardware",
+  "date": "2026-12-21T19:18:00+01:00"
+ },
+ {
+  "id": "radar:c30cde5f82602c8a",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Dark Souls Remastered al -58%: a soli 17€ impari a combattere morendo",
+  "url": "https://www.spaziogames.it/offerte/dark-souls-remastered-al-58-a-soli-17eur-impari-a-combattere-morendo",
+  "source": "SpazioGames",
+  "date": "2026-12-21T21:36:00+01:00"
+ },
+ {
+  "id": "radar:92b88ae0c6c69346",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Logitech G G321 al -60%: cuffie wireless da gaming a soli 27,70€",
+  "url": "https://www.spaziogames.it/articoli/logitech-g-g321-al-60-cuffie-wireless-da-gaming-a-soli-2770eur",
+  "source": "SpazioGames",
+  "date": "2026-12-21T22:32:00+01:00"
+ },
+ {
   "id": "radar:72d54bde5645937b",
   "kind": "radar",
   "niche": "hardware",
