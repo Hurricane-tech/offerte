@@ -1,5 +1,32 @@
 [
  {
+  "id": "radar:65e07ebb1299a72a",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Age of Empires III Definitive Edition, -44%: a soli 11€ comandi gli eserciti",
+  "url": "https://www.spaziogames.it/offerte/age-of-empires-iii-definitive-edition-44-a-soli-11eur-comandi-gli-eserciti",
+  "source": "SpazioGames",
+  "date": "2026-12-22T11:37:00+01:00"
+ },
+ {
+  "id": "radar:50c3199dc8377669",
+  "kind": "radar",
+  "niche": "domotica",
+  "title": "Due Shelly 1 Mini Gen 3 a soli 22,99€ per controllare le luci a voce",
+  "url": "https://www.tomshw.it/altro/due-shelly-1-mini-gen-3-a-soli-2299eur-per-controllare-le-luci-a-voce",
+  "source": "Tom's Hardware",
+  "date": "2026-12-22T13:18:00+01:00"
+ },
+ {
+  "id": "radar:8940e44ef273eedc",
+  "kind": "radar",
+  "niche": "nas",
+  "title": "Seagate Expansion 16TB a 532,99€, il minimo di sempre per i tuoi backup",
+  "url": "https://www.tomshw.it/hardware/seagate-expansion-16tb-a-53299eur-il-minimo-di-sempre-per-i-tuoi-backup",
+  "source": "Tom's Hardware",
+  "date": "2026-12-22T13:48:00+01:00"
+ },
+ {
   "id": "radar:a1a007fcd19338a2",
   "kind": "radar",
   "niche": "hardware",
