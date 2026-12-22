@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:3d43e34c1836d668",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "HUAWEI MatePad Air, a 709€ hai già tastiera e penna per studio e lavoro",
+  "url": "https://www.tomshw.it/smartphone/huawei-matepad-air-a-709eur-hai-gia-tastiera-e-penna-per-studio-e-lavoro",
+  "source": "Tom's Hardware",
+  "date": "2026-12-22T20:18:00+01:00"
+ },
+ {
+  "id": "radar:5dcb577d452e2a69",
+  "kind": "radar",
+  "niche": "domotica",
+  "title": "SONOFF, due termoigrometri Zigbee a soli 25,82€ per controllare casa dal telefono",
+  "url": "https://www.tomshw.it/altro/sonoff-due-termoigrometri-zigbee-a-soli-2582eur-per-controllare-casa-dal-telefono",
+  "source": "Tom's Hardware",
+  "date": "2026-12-22T20:48:00+01:00"
+ },
+ {
+  "id": "radar:7fedc20e22993aa8",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Ys IX Monstrum Nox Ultimate Edition da 94€ a 71€, un GDR d'azione con ben 45 DLC",
+  "url": "https://www.spaziogames.it/offerte/ys-ix-monstrum-nox-ultimate-edition-da-94eur-a-71eur-un-gdr-dazione-con-ben-45-dlc",
+  "source": "SpazioGames",
+  "date": "2026-12-22T21:39:00+01:00"
+ },
+ {
+  "id": "radar:f0576768be18a526",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "TUF Gaming 16, RTX 5070 e 144 Hz per giocare anche fuori casa a 1.599€",
+  "url": "https://www.spaziogames.it/articoli/tuf-gaming-16-rtx-5070-e-144-hz-per-giocare-anche-fuori-casa-a-1599eur",
+  "source": "SpazioGames",
+  "date": "2026-12-22T22:02:00+01:00"
+ },
+ {
   "id": "radar:65e07ebb1299a72a",
   "kind": "radar",
   "niche": "gaming",
