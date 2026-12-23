@@ -7,10 +7,9 @@ import urllib.request
 
 DISCLOSURE = "Link affiliati: in qualità di Affiliato Amazon ricevo un guadagno dagli acquisti idonei."
 
-
 def format_message(item, cfg):
     n = cfg["niches"].get(item["niche"], {})
-    tag = f"{n.get('emoji', '')} #{item['niche'].replace('-', '_')} #HurricaneTech".strip()
+    tag = f"{n.get('emoji', '')} #{item['niche'].replace('-', '_')} #{cfg.get('hashtag', 'HurricaneTech')}".strip()
     title = html.escape(item["title"])
     url = html.escape(item["url"], quote=True)
     if item["kind"] == "amazon":
@@ -18,7 +17,6 @@ def format_message(item, cfg):
         return f"🔥 <b>{title}</b>{note}\n\n👉 <a href=\"{url}\">Vedi su Amazon</a>\n\n{tag}\n<i>{DISCLOSURE}</i>"
     src = html.escape(item["source"])
     return f"📰 <b>{title}</b>\n\nFonte: {src}\n👉 <a href=\"{url}\">Leggi l'offerta</a>\n\n{tag}"
-
 
 def send(text):
     token = os.environ.get("TELEGRAM_TOKEN", "").strip()

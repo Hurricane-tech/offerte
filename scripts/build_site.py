@@ -1,12 +1,11 @@
-"""Genera docs/index.html (sito statico per GitHub Pages) dallo storico delle offerte."""
+"""Genera il sito statico per GitHub Pages (docs/index.html, oppure docs/bambini/index.html con MODE=kids)."""
 import html
 import os
 from datetime import datetime
 
-from collect import ROOT, load_config, load_json
+from collect import DATA_DIR, SITE_DIR, load_config, load_json
 
 DISCLOSURE = "In qualità di Affiliato Amazon ricevo un guadagno dagli acquisti idonei. I link alle offerte Amazon sono link affiliati: per te il prezzo non cambia."
-
 
 def fmt_date(iso):
     try:
@@ -14,11 +13,11 @@ def fmt_date(iso):
     except ValueError:
         return ""
 
-
 def build():
     cfg = load_config()
-    items = load_json(os.path.join(ROOT, "data", "site_items.json"), [])
+    items = load_json(os.path.join(DATA_DIR, "site_items.json"), [])
     niches = cfg["niches"]
+    acc = cfg.get("accent", "#4f9dff")
 
     chips = ['<button class="chip on" data-n="all">Tutte</button>'] + [
         f'<button class="chip" data-n="{k}">{n["emoji"]} {html.escape(n["label"])}</button>' for k, n in niches.items()
@@ -49,8 +48,8 @@ def build():
 <title>{html.escape(cfg["site_title"])}</title>
 <meta name="description" content="{html.escape(cfg["site_tagline"])}">
 <style>
-:root{{--bg:#0f1115;--card:#181b22;--txt:#e8eaee;--mut:#8b93a3;--acc:#4f9dff;--brd:#262b36}}
-@media(prefers-color-scheme:light){{:root{{--bg:#f6f7f9;--card:#fff;--txt:#14161a;--mut:#5d6575;--acc:#0b63d6;--brd:#e1e4ea}}}}
+:root{{--bg:#0f1115;--card:#181b22;--txt:#e8eaee;--mut:#8b93a3;--acc:{acc};--brd:#262b36}}
+@media(prefers-color-scheme:light){{:root{{--bg:#f6f7f9;--card:#fff;--txt:#14161a;--mut:#5d6575;--acc:{acc};--brd:#e1e4ea}}}}
 *{{box-sizing:border-box}}body{{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--txt)}}
 .wrap{{max-width:760px;margin:0 auto;padding:20px 16px 60px}}
 h1{{font-size:1.6rem;margin:.2em 0}}.tag{{color:var(--mut);margin:0 0 14px}}
@@ -79,12 +78,11 @@ document.querySelectorAll('.chip').forEach(function(b){{b.onclick=function(){{
 }}}});
 </script>
 </body></html>"""
-    out = os.path.join(ROOT, "docs", "index.html")
+    out = os.path.join(SITE_DIR, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write(page)
-    print(f"sito generato: {len(items)} offerte -> docs/index.html")
-
+    print(f"sito generato: {len(items)} offerte -> {os.path.relpath(out)}")
 
 if __name__ == "__main__":
     build()

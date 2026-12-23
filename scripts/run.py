@@ -2,12 +2,11 @@
 import os
 
 import build_site
-from collect import ROOT, load_config, load_json, manual_items, radar_items, save_json
+from collect import DATA_DIR, load_config, load_json, manual_items, radar_items, save_json
 from telegram_post import format_message, send
 
-STATE = os.path.join(ROOT, "data", "posted.json")
-SITE = os.path.join(ROOT, "data", "site_items.json")
-
+STATE = os.path.join(DATA_DIR, "posted.json")
+SITE = os.path.join(DATA_DIR, "site_items.json")
 
 def main():
     cfg = load_config()
@@ -23,7 +22,7 @@ def main():
             send(format_message(item, cfg))
         except Exception as e:
             print(f"[errore] Telegram per {item['id']}: {e}")
-            continue  # non segnarla come pubblicata: ci riprova al prossimo giro
+            continue # non segnarla come pubblicata: ci riprova al prossimo giro
         posted.add(item["id"])
         site_items.insert(0, item)
 
@@ -31,7 +30,6 @@ def main():
     save_json(STATE, sorted(posted))
     save_json(SITE, site_items)
     build_site.build()
-
 
 if __name__ == "__main__":
     main()

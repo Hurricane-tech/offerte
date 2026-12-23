@@ -1,4 +1,7 @@
-"""Raccolta offerte: feed "radar" (titolo + link alla fonte) e prodotti manuali (link affiliato Amazon)."""
+"""Raccolta offerte: feed "radar" (titolo + link alla fonte) e prodotti manuali (link affiliato Amazon).
+
+Con la variabile d'ambiente MODE=kids usa config_kids.json, deals_kids.csv, data/kids/ e docs/bambini/.
+"""
 import csv
 import hashlib
 import html
@@ -14,11 +17,16 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (compatible; OfferteBot/1.0)"
 
+MODE = os.environ.get("MODE", "").strip().lower()
+KIDS = MODE == "kids"
+CONFIG_FILE = "config_kids.json" if KIDS else "config.json"
+DEALS_FILE = "deals_kids.csv" if KIDS else "deals.csv"
+DATA_DIR = os.path.join(ROOT, "data", "kids") if KIDS else os.path.join(ROOT, "data")
+SITE_DIR = os.path.join(ROOT, "docs", "bambini") if KIDS else os.path.join(ROOT, "docs")
 
 def load_config():
-    with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
+    with open(os.path.join(ROOT, CONFIG_FILE), encoding="utf-8") as f:
         return json.load(f)
-
 
 def load_json(path, default):
     try:
@@ -27,16 +35,13 @@ def load_json(path, default):
     except (FileNotFoundError, json.JSONDecodeError):
         return default
 
-
 def save_json(path, data):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
 
-
 def strip_tags(text):
     return html.unescape(re.sub(r"<[^>]+>", " ", text or "")).strip()
-
 
 def parse_date(s):
     if not s:
@@ -49,7 +54,6 @@ def parse_date(s):
         except ValueError:
             return datetime.now(timezone.utc)
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
-
 
 def fetch_feed(feed):
     req = urllib.request.Request(feed["url"], headers={"User-Agent": UA})
@@ -78,7 +82,6 @@ def fetch_feed(feed):
         })
     return items
 
-
 def classify(text, niches):
     t = text.lower()
     found = []
@@ -91,19 +94,21 @@ def classify(text, niches):
                 break
     return found
 
-
 def radar_items(cfg):
     out = []
     deal_words = [w.lower() for w in cfg["deal_words"]]
     for feed in cfg["feeds"]:
         try:
             items = fetch_feed(feed)
-        except Exception as e:  # una fonte non raggiungibile non deve fermare tutto
+        except Exception as e: # una fonte non raggiungibile non deve fermare tutto
             print(f"[avviso] feed {feed['name']}: {e}", file=sys.stderr)
             continue
         for it in items:
             title_l = it["title"].lower()
             if not any(w in title_l for w in deal_words):
+                continue
+            text_l = (it["title"] + " " + it["summary"]).lower()
+            if any(w in text_l for w in cfg.get("exclude_words", [])):
                 continue
             niches = classify(it["title"] + " " + it["summary"], cfg["niches"])
             if not niches:
@@ -120,18 +125,17 @@ def radar_items(cfg):
     out.sort(key=lambda x: x["date"], reverse=True)
     return out
 
-
 def affiliate_url(asin, cfg):
     tag = os.environ.get("AMAZON_TAG", "").strip()
     url = f"https://{cfg['amazon_domain']}/dp/{asin}"
     return f"{url}?tag={tag}" if tag else url
 
-
 def manual_items(cfg):
-    path = os.path.join(ROOT, "deals.csv")
+    path = os.path.join(ROOT, DEALS_FILE)
     out = []
     if not os.path.exists(path):
         return out
+    default_niche = next(iter(cfg["niches"]))
     with open(path, encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f):
             asin = (row.get("asin") or "").strip().upper()
@@ -139,7 +143,7 @@ def manual_items(cfg):
                 continue
             niche = (row.get("niche") or "").strip()
             if niche not in cfg["niches"]:
-                niche = "hardware"
+                niche = default_niche
             out.append({
                 "id": "asin:" + asin,
                 "kind": "amazon",
