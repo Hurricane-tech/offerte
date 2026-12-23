@@ -1,0 +1,25 @@
+{
+  "site_title": "Offerte per Bambini",
+  "site_tagline": "Giochi, giocattoli, libri da colorare, cancelleria e attività. Le offerte che valgono, ogni giorno.",
+  "telegram_channel_url": "https://t.me/Hurricane_kids",
+  "hashtag": "HurricaneKids",
+  "accent": "#ff7a3d",
+  "amazon_domain": "www.amazon.it",
+  "max_radar_posts_per_run": 3,
+  "max_site_items": 150,
+  "exclude_words": ["adulti", "adulto", "collezionisti", "ultimate collector", "icons", "technic"],
+  "deal_words": ["offert", "sconto", "scont", "minimo storico", "prezzo", "risparmi", "a soli", "coupon", "€", "euro", "promo", "black friday", "cyber monday"],
+  "feeds": [
+    {"name": "HDblog", "url": "https://www.hdblog.it/rss/"},
+    {"name": "SpazioGames", "url": "https://www.spaziogames.it/feed"},
+    {"name": "Tom's Hardware", "url": "https://www.tomshw.it/feed"},
+    {"name": "Macitynet", "url": "https://www.macitynet.it/category/offerte/feed/"}
+  ],
+  "niches": {
+    "giochi": {"label": "Giochi e giocattoli", "emoji": "🧸", "keywords": ["giocattol", "giochi da tavolo", "gioco da tavolo", "puzzle", "peluche", "bambole", "barbie", "hot wheels", "playmobil", "monopattin", "bambini", "bambino", "giochi per bambini"]},
+    "costruzioni": {"label": "LEGO e costruzioni", "emoji": "🧱", "keywords": ["lego", "duplo", "mattoncini", "costruzioni", "meccano", "k'nex"]},
+    "colori": {"label": "Colori e attività", "emoji": "🎨", "keywords": ["colorare", "pennarelli", "pastelli", "pongo", "play-doh", "plastilina", "acquerelli", "creativ", "pittura per bambini"]},
+    "libri": {"label": "Libri per bambini", "emoji": "📚", "keywords": ["libri per bambini", "libro per bambini", "albi illustrati", "fiabe", "favole"]},
+    "scuola": {"label": "Cancelleria e scuola", "emoji": "✏️", "keywords": ["cancelleria", "zaino scuola", "zaino scolastico", "astuccio", "diario scolastico", "quaderni", "matite"]}
+  }
+}
