@@ -1,4 +1,4 @@
-"""Genera il sito statico per GitHub Pages (docs/index.html, oppure docs/bambini/index.html con MODE=kids)."""
+"""Genera il sito statico per GitHub Pages (docs/index.html, oppure docs/kids/index.html con MODE=kids)."""
 import html
 import os
 from datetime import datetime

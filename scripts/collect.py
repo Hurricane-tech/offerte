@@ -1,6 +1,6 @@
 """Raccolta offerte: feed "radar" (titolo + link alla fonte) e prodotti manuali (link affiliato Amazon).
 
-Con la variabile d'ambiente MODE=kids usa config_kids.json, deals_kids.csv, data/kids/ e docs/bambini/.
+Con la variabile d'ambiente MODE=kids usa config_kids.json, deals_kids.csv, data/kids/ e docs/kids/.
 """
 import csv
 import hashlib
@@ -22,7 +22,7 @@ KIDS = MODE == "kids"
 CONFIG_FILE = "config_kids.json" if KIDS else "config.json"
 DEALS_FILE = "deals_kids.csv" if KIDS else "deals.csv"
 DATA_DIR = os.path.join(ROOT, "data", "kids") if KIDS else os.path.join(ROOT, "data")
-SITE_DIR = os.path.join(ROOT, "docs", "bambini") if KIDS else os.path.join(ROOT, "docs")
+SITE_DIR = os.path.join(ROOT, "docs", "kids") if KIDS else os.path.join(ROOT, "docs")
 
 def load_config():
     with open(os.path.join(ROOT, CONFIG_FILE), encoding="utf-8") as f:
