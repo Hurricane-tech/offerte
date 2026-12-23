@@ -1,5 +1,164 @@
 [
  {
+  "id": "radar:d51ec78f06958e98",
+  "kind": "radar",
+  "niche": "costruzioni",
+  "title": "Offerte Amazon 17 dicembre: Apple, Twinkly, Razer, Garmin, Netatmo, LEGO, Samsung – aggiornato",
+  "url": "https://www.macitynet.it/offerte-amazon-17-dicembre-2026/",
+  "source": "Macitynet",
+  "date": "2026-12-17T15:14:49+00:00"
+ },
+ {
+  "id": "asin:B0DQVKBJTR",
+  "kind": "amazon",
+  "niche": "giochi",
+  "title": "Kosmos Exit - gioco cooperativo per bambini dai 5 anni",
+  "note": "Puzzle-avventura da risolvere insieme da 1 a 4 bambini",
+  "url": "https://www.amazon.it/dp/B0DQVKBJTR?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322541+00:00"
+ },
+ {
+  "id": "asin:B09PRGVZCJ",
+  "kind": "amazon",
+  "niche": "giochi",
+  "title": "Janod Puzzle Museo di Storia Naturale 100 pezzi",
+  "note": "Puzzle sui dinosauri dai 6 anni con poster incluso",
+  "url": "https://www.amazon.it/dp/B09PRGVZCJ?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322534+00:00"
+ },
+ {
+  "id": "asin:B0D35XDDK4",
+  "kind": "amazon",
+  "niche": "giochi",
+  "title": "Ravensburger Puzzle 200 pezzi XXL Lo Schiaccianoci",
+  "note": "Puzzle XXL per bambini dagli 8 anni",
+  "url": "https://www.amazon.it/dp/B0D35XDDK4?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322527+00:00"
+ },
+ {
+  "id": "asin:B0HT8YHTQS",
+  "kind": "amazon",
+  "niche": "colori",
+  "title": "Piccoli Amici - libro da colorare dal primo anno",
+  "note": "25 animali da colorare per i più piccoli",
+  "url": "https://www.amazon.it/dp/B0HT8YHTQS?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322520+00:00"
+ },
+ {
+  "id": "asin:B0HF5MZDK6",
+  "kind": "amazon",
+  "niche": "colori",
+  "title": "Le 4 stagioni con gli amici del bosco - libro da colorare",
+  "note": "Grande libro da colorare per bambini con gli animali del bosco",
+  "url": "https://www.amazon.it/dp/B0HF5MZDK6?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322513+00:00"
+ },
+ {
+  "id": "asin:B07D1BY2QD",
+  "kind": "amazon",
+  "niche": "scuola",
+  "title": "BIC Kids Pennarelli lavabili punta media - set da 36",
+  "note": "Set da 36 pennarelli (2x18) per scuola e tempo libero",
+  "url": "https://www.amazon.it/dp/B07D1BY2QD?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322506+00:00"
+ },
+ {
+  "id": "asin:B0CY5HTNF9",
+  "kind": "amazon",
+  "niche": "scuola",
+  "title": "Alpino Astuccio 12 pennarelli lavabili per bambini",
+  "note": "Pennarelli lavabili in astuccio blu: pratici per casa e scuola",
+  "url": "https://www.amazon.it/dp/B0CY5HTNF9?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322499+00:00"
+ },
+ {
+  "id": "asin:B0C7HL9HKY",
+  "kind": "amazon",
+  "niche": "colori",
+  "title": "CRAYOLA Mini Kids - primo set colori e adesivi",
+  "note": "Idea regalo creativa per i primi disegni",
+  "url": "https://www.amazon.it/dp/B0C7HL9HKY?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322492+00:00"
+ },
+ {
+  "id": "asin:B0C81YYS82",
+  "kind": "amazon",
+  "niche": "colori",
+  "title": "CRAYOLA Color Wonder - set Bluey con 18 pagine da colorare",
+  "note": "Pennarelli senza macchia: colorano solo la carta Color Wonder",
+  "url": "https://www.amazon.it/dp/B0C81YYS82?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322485+00:00"
+ },
+ {
+  "id": "asin:B00DQMVUWQ",
+  "kind": "amazon",
+  "niche": "colori",
+  "title": "CARIOCA Pennarelli Jumbo Paperboard Wallet",
+  "note": "Pennarelli colorati con punta maxi per le manine dei più piccoli",
+  "url": "https://www.amazon.it/dp/B00DQMVUWQ?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322477+00:00"
+ },
+ {
+  "id": "asin:B01N2PLTVL",
+  "kind": "amazon",
+  "niche": "costruzioni",
+  "title": "LEGO DUPLO Classic Base verde 10460",
+  "note": "Dal primo anno: base verde su cui costruire e giocare con i mattoncini DUPLO",
+  "url": "https://www.amazon.it/dp/B01N2PLTVL?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322469+00:00"
+ },
+ {
+  "id": "asin:B0FPXFBP42",
+  "kind": "amazon",
+  "niche": "costruzioni",
+  "title": "LEGO DUPLO Rampe creative 3 in 1 con veicoli 10478",
+  "note": "Dai 3 anni: rampe e veicoli da costruire in tre modi diversi",
+  "url": "https://www.amazon.it/dp/B0FPXFBP42?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322461+00:00"
+ },
+ {
+  "id": "asin:B0FPXGMSQ3",
+  "kind": "amazon",
+  "niche": "costruzioni",
+  "title": "LEGO DUPLO Peppa Pig Villetta familiare 10467",
+  "note": "Dai 2 anni: la casa di Peppa con 5 personaggi",
+  "url": "https://www.amazon.it/dp/B0FPXGMSQ3?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322452+00:00"
+ },
+ {
+  "id": "asin:B01MYVG8M7",
+  "kind": "amazon",
+  "niche": "costruzioni",
+  "title": "LEGO DUPLO Peppa Pig Trattore e mercato 10468",
+  "note": "Dai 2 anni: trattore e banco del mercato con le figure di Peppa Pig",
+  "url": "https://www.amazon.it/dp/B01MYVG8M7?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322441+00:00"
+ },
+ {
+  "id": "asin:B01NAEKPWW",
+  "kind": "amazon",
+  "niche": "costruzioni",
+  "title": "LEGO DUPLO Autopompa con manichetta e pompiere 10473",
+  "note": "Set per i più piccoli dai 2 anni: camion dei pompieri con manichetta e personaggio",
+  "url": "https://www.amazon.it/dp/B01NAEKPWW?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-23T10:48:54.322415+00:00"
+ },
+ {
   "id": "radar:d035f50a2e2d4d66",
   "kind": "radar",
   "niche": "costruzioni",
