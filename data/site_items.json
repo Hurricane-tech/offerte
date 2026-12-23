@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:a1fbaa4e77fc2e72",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "Fori nel calcestruzzo con DEWALT XR 18V, il tassellatore a 233,79€",
+  "url": "https://www.tomshw.it/altro/fori-nel-calcestruzzo-con-dewalt-xr-18v-il-tassellatore-a-23379eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-23T17:18:00+01:00"
+ },
+ {
+  "id": "radar:77668b7d2cd2bd9a",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Street Fighter 6 Years 1-2 Fighters Edition: 26 lottatori a soli 28€ (-53%)",
+  "url": "https://www.spaziogames.it/offerte/street-fighter-6-years-1-2-fighters-edition-26-lottatori-a-soli-28eur-53",
+  "source": "SpazioGames",
+  "date": "2026-12-23T17:37:00+01:00"
+ },
+ {
+  "id": "radar:c0b339c4a440f570",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Aqara P100 a soli 36,99€, sorvegli le finestre senza pezzi da allineare",
+  "url": "https://www.tomshw.it/altro/aqara-p100-a-soli-3699eur-sorvegli-le-finestre-senza-pezzi-da-allineare",
+  "source": "Tom's Hardware",
+  "date": "2026-12-23T19:18:00+01:00"
+ },
+ {
+  "id": "radar:42206df8c9591ecd",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Farming Simulator 25 Highlands Fishing Edition, campi e pesca a soli 24€ (-53%)",
+  "url": "https://www.spaziogames.it/offerte/farming-simulator-25-highlands-fishing-edition-campi-e-pesca-a-soli-24eur-53",
+  "source": "SpazioGames",
+  "date": "2026-12-23T21:37:00+01:00"
+ },
+ {
   "id": "radar:7ad21a6cf69b18a1",
   "kind": "radar",
   "niche": "hardware",
