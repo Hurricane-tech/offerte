@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartoncini Allegri - Pagine da colorare gratis</title>
+<meta name="description" content="Scarica gratis le pagine da colorare di Calzino, Bip e Bop, Nuvolo e dei personaggi di Cartoncini Allegri.">
+<style>
+  :root { --ink:#2b2140; --sun:#ffd94a; --sky:#cfe9ff; --pink:#ff8fb1; --green:#7bd88f; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color:var(--ink); background: linear-gradient(#cfe9ff, #fff7d6); min-height:100vh; }
+  main { max-width: 680px; margin: 0 auto; padding: 28px 18px 48px; }
+  h1 { font-size: 2rem; margin: 0 0 6px; text-align:center; }
+  .sub { text-align:center; margin: 0 0 24px; font-size:1.1rem; }
+  .card { background:#fff; border-radius:22px; padding:22px; margin-bottom:20px; box-shadow: 0 6px 0 rgba(43,33,64,.12); }
+  .card h2 { margin:0 0 8px; font-size:1.35rem; }
+  .btn { display:block; text-align:center; text-decoration:none; font-weight:bold; font-size:1.2rem; padding:16px 18px; border-radius:16px; margin-top:14px; color:var(--ink); }
+  .btn.pdf { background:var(--sun); border:3px solid var(--ink); }
+  .btn.gioco { background:var(--green); border:3px solid var(--ink); }
+  .btn.tg { background:#e8f1fb; border:3px solid var(--ink); }
+  .btn.yt { background:#ffe3ea; border:3px solid var(--ink); }
+  ul { margin:8px 0 0 18px; padding:0; }
+  .parents { background:#fffdf3; }
+  .tag { display:inline-block; font-size:.8rem; font-weight:bold; background:var(--green); border-radius:99px; padding:3px 10px; margin-bottom:8px; }
+  footer { font-size:.85rem; line-height:1.5; opacity:.85; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🧦 Cartoncini Allegri 🎨</h1>
+  <p class="sub">Pagine da colorare gratis con Calzino, Bip e Bop e tutti i loro amici!</p>
+
+  <section class="card">
+    <h2>Scarica le pagine da colorare</h2>
+    <p>Un PDF di 11 pagine da stampare: Calzino, Bip e Bop, Nuvolo e tanti altri personaggi da colorare come vuoi tu.</p>
+    <a class="btn pdf" href="https://hurricane-tech.github.io/offerte/pagine-da-colorare.pdf">⬇️ Scarica il PDF gratis</a>
+  </section>
+
+  <section class="card">
+    <h2>Gioca con i personaggi</h2>
+    <p>Dodici giochini gratis con Calzino, Bip e Bop, Nuvolo e il Biscotto, dal telefono e dal computer.</p>
+    <a class="btn gioco" href="https://hurricane-tech.github.io/offerte/giochi/">🎮 Gioca con i personaggi</a>
+  </section>
+
+  <section class="card">
+    <h2>Guarda i cartoni</h2>
+    <p>Nuovi episodi brevi per bambini, con personaggi originali.</p>
+    <a class="btn yt" href="https://www.youtube.com/@CartonciniAllegri">▶️ Vai al canale YouTube</a>
+  </section>
+
+  <section class="card parents">
+    <span class="tag">Per i genitori</span>
+    <h2>Offerte per bambini su Telegram</h2>
+    <p>Giochi, giocattoli, libri da colorare, cancelleria e attività: le offerte migliori per i più piccoli, aggiornate ogni giorno.</p>
+    <a class="btn tg" href="https://t.me/Hurricane_kids">📲 Iscriviti a Hurricane Kids</a>
+  </section>
+
+  <section class="card parents">
+    <span class="tag">Per i genitori</span>
+    <h2>Offerte tech su Telegram</h2>
+    <p>Oltre ai cartoni, curo un canale Telegram con le migliori offerte di tecnologia, hardware, giochi e fai da te, aggiornato ogni giorno.</p>
+    <a class="btn tg" href="https://t.me/Hurricane_tech">📲 Iscriviti al canale Telegram</a>
+    <p><a href="https://hurricane-tech.github.io/offerte/">Oppure guarda le offerte sul sito</a></p>
+  </section>
+
+  <footer>
+    <p>Le pagine da colorare sono gratuite e per uso personale.</p>
+    <p>Le offerte sono rivolte agli adulti. In qualità di Affiliato Amazon ricevo un guadagno dagli acquisti idonei. I link alle offerte Amazon sono link affiliati: per te il prezzo non cambia.</p>
+  </footer>
+</main>
+</body>
+</html>
