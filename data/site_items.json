@@ -1,5 +1,65 @@
 [
  {
+  "id": "asin:B0DDXVMV2N",
+  "kind": "amazon",
+  "niche": "domotica",
+  "title": "SONOFF ZBMINIR2 - 2 interruttori smart Zigbee",
+  "note": "Moduli compatti per comandare le luci con un hub Zigbee",
+  "url": "https://www.amazon.it/dp/B0DDXVMV2N?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:14.242560+00:00"
+ },
+ {
+  "id": "asin:B0CQCDPLCF",
+  "kind": "amazon",
+  "niche": "domotica",
+  "title": "Shelly 1 Mini Gen3 - 2 mini relè smart",
+  "note": "Relè Wi-Fi e Bluetooth per rendere smart luci e dispositivi",
+  "url": "https://www.amazon.it/dp/B0CQCDPLCF?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:14.242553+00:00"
+ },
+ {
+  "id": "asin:B0B2PXGM56",
+  "kind": "amazon",
+  "niche": "domotica",
+  "title": "Tapo P105 - presa smart Wi-Fi italiana",
+  "note": "Si comanda da app o a voce con Alexa e Google Home",
+  "url": "https://www.amazon.it/dp/B0B2PXGM56?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:14.242544+00:00"
+ },
+ {
+  "id": "asin:B0CD79M1NV",
+  "kind": "amazon",
+  "niche": "maker",
+  "title": "ELEGOO PLA+ nero 1 kg - filamento per stampante 3D",
+  "note": "Filamento da 1.75 mm adatto alla maggior parte delle stampanti 3D",
+  "url": "https://www.amazon.it/dp/B0CD79M1NV?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:14.242536+00:00"
+ },
+ {
+  "id": "asin:B0D8T5XD3P",
+  "kind": "amazon",
+  "niche": "maker",
+  "title": "ELEGOO ESP32 - 3 schede di sviluppo USB-C",
+  "note": "Wi-Fi e Bluetooth per i tuoi progetti di elettronica e domotica",
+  "url": "https://www.amazon.it/dp/B0D8T5XD3P?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:14.242529+00:00"
+ },
+ {
+  "id": "asin:B0G11W4YRR",
+  "kind": "amazon",
+  "niche": "maker",
+  "title": "Arduino Starter Kit R4 - kit ufficiale con scheda UNO R4",
+  "note": "Per imparare elettronica e programmazione partendo da zero",
+  "url": "https://www.amazon.it/dp/B0G11W4YRR?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:14.242521+00:00"
+ },
+ {
   "id": "radar:a1fbaa4e77fc2e72",
   "kind": "radar",
   "niche": "fai-da-te",
