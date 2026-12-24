@@ -7,7 +7,7 @@
   "amazon_domain": "www.amazon.it",
   "max_radar_posts_per_run": 3,
   "max_site_items": 150,
-  "exclude_words": ["adulti", "adulto", "collezionisti", "ultimate collector", "icons", "technic"],
+  "exclude_words": ["adulti", "adulto", "collezionisti", "da collezione", "ultimate collector", "icons", "technic"],
   "deal_words": ["offert", "sconto", "scont", "minimo storico", "prezzo", "risparmi", "a soli", "coupon", "€", "euro", "promo", "black friday", "cyber monday"],
   "feeds": [
     {"name": "HDblog", "url": "https://www.hdblog.it/rss/"},
