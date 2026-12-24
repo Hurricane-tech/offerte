@@ -1,5 +1,74 @@
 [
  {
+  "id": "radar:c21d29af7f1d87fb",
+  "kind": "radar",
+  "niche": "giochi",
+  "title": "DeLorean di Ritorno al futuro III, 7 cm da collezione a 26,90€",
+  "url": "https://www.spaziogames.it/articoli/delorean-di-ritorno-al-futuro-iii-7-cm-da-collezione-a-2690eur",
+  "source": "SpazioGames",
+  "date": "2026-12-23T22:32:00+01:00"
+ },
+ {
+  "id": "asin:B07ZK2H3SN",
+  "kind": "amazon",
+  "niche": "colori",
+  "title": "GIOTTO be-bè - barattolo da 12 pastelloni a cera",
+  "note": "12 colori assortiti per i primi disegni",
+  "url": "https://www.amazon.it/dp/B07ZK2H3SN?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:35.892568+00:00"
+ },
+ {
+  "id": "asin:8868904608",
+  "kind": "amazon",
+  "niche": "libri",
+  "title": "Toc toc... che fiaba è? - libro illustrato",
+  "note": "Un libro a colori per giocare con le fiabe più amate",
+  "url": "https://www.amazon.it/dp/8868904608?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:35.892561+00:00"
+ },
+ {
+  "id": "asin:880463300X",
+  "kind": "amazon",
+  "niche": "libri",
+  "title": "Il piccolissimo bruco Maisazio - libro illustrato",
+  "note": "Il classico di Eric Carle in formato piccolo",
+  "url": "https://www.amazon.it/dp/880463300X?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:35.892555+00:00"
+ },
+ {
+  "id": "asin:8867143336",
+  "kind": "amazon",
+  "niche": "libri",
+  "title": "Il Gruffalò - libro illustrato",
+  "note": "La storia del topolino furbo e del mostro nel bosco",
+  "url": "https://www.amazon.it/dp/8867143336?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:35.892549+00:00"
+ },
+ {
+  "id": "asin:B092WXZNHP",
+  "kind": "amazon",
+  "niche": "giochi",
+  "title": "Clementoni Nomi Cose e Città - gioco da tavolo",
+  "note": "Dai 7 anni: un classico da 2 a 6 giocatori con 29 carte categoria",
+  "url": "https://www.amazon.it/dp/B092WXZNHP?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:35.892542+00:00"
+ },
+ {
+  "id": "asin:B00007F8Q0",
+  "kind": "amazon",
+  "niche": "giochi",
+  "title": "Salva le scimmie - gioco Mattel per tutta la famiglia",
+  "note": "Da 2 a 4 giocatori: sfila i bastoncini senza far cadere le scimmie",
+  "url": "https://www.amazon.it/dp/B00007F8Q0?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-24T07:07:35.892536+00:00"
+ },
+ {
   "id": "radar:6273570a59ce9573",
   "kind": "radar",
   "niche": "giochi",
