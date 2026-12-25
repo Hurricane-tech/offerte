@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:a940c682fd12e069",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Razer Nommo V2 X al minimo di 106,04€, per giocare senza cuffie",
+  "url": "https://www.spaziogames.it/articoli/razer-nommo-v2-x-al-minimo-di-10604eur-per-giocare-senza-cuffie",
+  "source": "SpazioGames",
+  "date": "2026-12-25T10:02:00+01:00"
+ },
+ {
+  "id": "radar:b120b947763896a0",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Un mouse per tre dispositivi: Trust Ozaa Compact costa solo 26,23€",
+  "url": "https://www.tomshw.it/hardware/un-mouse-per-tre-dispositivi-trust-ozaa-compact-costa-solo-2623eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-25T11:18:00+01:00"
+ },
+ {
+  "id": "radar:73f11c451cf7255c",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "La presa SONOFF ti mostra i consumi e automatizza casa per 15,28€",
+  "url": "https://www.tomshw.it/altro/la-presa-sonoff-ti-mostra-i-consumi-e-automatizza-casa-per-1528eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-25T12:48:00+01:00"
+ },
+ {
+  "id": "radar:55d4bf87622d3d4f",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "Lavori senza cavi con la smerigliatrice Makita 18V a 128,49€",
+  "url": "https://www.tomshw.it/altro/lavori-senza-cavi-con-la-smerigliatrice-makita-18v-a-12849eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-25T13:18:00+01:00"
+ },
+ {
   "id": "radar:1b813bfd238de51b",
   "kind": "radar",
   "niche": "fai-da-te",
