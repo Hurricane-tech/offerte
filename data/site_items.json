@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:745ee639862ea9c4",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "FOSSiBOT F1800, 449€ per alimentare anche frigo e utensili lontano da casa",
+  "url": "https://www.tomshw.it/altro/fossibot-f1800-449eur-per-alimentare-anche-frigo-e-utensili-lontano-da-casa",
+  "source": "Tom's Hardware",
+  "date": "2026-12-25T17:18:00+01:00"
+ },
+ {
+  "id": "radar:de4bf3c04e19d386",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "ASUS TUF Gaming H1 Gen II a soli 38,02€, pronte per PC e PlayStation",
+  "url": "https://www.tomshw.it/hardware/asus-tuf-gaming-h1-gen-ii-a-soli-3802eur-pronte-per-pc-e-playstation",
+  "source": "Tom's Hardware",
+  "date": "2026-12-25T20:17:00+01:00"
+ },
+ {
+  "id": "radar:0a382bbd14bcb244",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Turtle Beach VelocityOne Race KD3, Direct Drive e pedali per Xbox a 262,50€",
+  "url": "https://www.spaziogames.it/articoli/turtle-beach-velocityone-race-kd3-direct-drive-e-pedali-per-xbox-a-26250eur",
+  "source": "SpazioGames",
+  "date": "2026-12-25T20:32:00+01:00"
+ },
+ {
+  "id": "radar:e9939a91480fcf53",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Valheim a soli 20€, sopravvivere insieme nel mondo dei miti norreni",
+  "url": "https://www.spaziogames.it/offerte/valheim-a-soli-20eur-sopravvivere-insieme-nel-mondo-dei-miti-norreni",
+  "source": "SpazioGames",
+  "date": "2026-12-25T21:37:00+01:00"
+ },
+ {
   "id": "radar:a940c682fd12e069",
   "kind": "radar",
   "niche": "hardware",
