@@ -1,5 +1,65 @@
 [
  {
+  "id": "asin:1409542319",
+  "kind": "amazon",
+  "niche": "libri",
+  "title": "La fattoria parlante - libro sonoro Usborne",
+  "note": "Un libro con i suoni degli animali della fattoria",
+  "url": "https://www.amazon.it/dp/1409542319?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-26T10:59:26.896625+00:00"
+ },
+ {
+  "id": "asin:8866566926",
+  "kind": "amazon",
+  "niche": "libri",
+  "title": "Favole al telefono di Gianni Rodari - edizione 60 anni",
+  "note": "Storie brevi da leggere insieme prima della nanna",
+  "url": "https://www.amazon.it/dp/8866566926?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-26T10:59:26.896619+00:00"
+ },
+ {
+  "id": "asin:B0D1VS4R55",
+  "kind": "amazon",
+  "niche": "scuola",
+  "title": "Giotto Colors Smile - 24 pastelli colorati",
+  "note": "Per rifare l'astuccio prima del rientro a scuola",
+  "url": "https://www.amazon.it/dp/B0D1VS4R55?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-26T10:59:26.896612+00:00"
+ },
+ {
+  "id": "asin:B09DDBWP9J",
+  "kind": "amazon",
+  "niche": "giochi",
+  "title": "Ravensburger Memory Animal Babies - 64 carte",
+  "note": "Dai 3 anni: il classico gioco di memoria con i cuccioli",
+  "url": "https://www.amazon.it/dp/B09DDBWP9J?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-26T10:59:26.896606+00:00"
+ },
+ {
+  "id": "asin:B07Y94Y3JL",
+  "kind": "amazon",
+  "niche": "giochi",
+  "title": "UNO Junior - gioco di carte Mattel",
+  "note": "Dai 3 anni: la versione semplificata di UNO con 3 livelli di gioco",
+  "url": "https://www.amazon.it/dp/B07Y94Y3JL?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-26T10:59:26.896599+00:00"
+ },
+ {
+  "id": "asin:B0FH5P3NPV",
+  "kind": "amazon",
+  "niche": "giochi",
+  "title": "Clementoni Sapientino - La Penna Parlante 1000 Quiz",
+  "note": "Dai 3 ai 6 anni: schede e penna interattiva per lettere numeri e parole",
+  "url": "https://www.amazon.it/dp/B0FH5P3NPV?tag=hurricanetech-21",
+  "source": "Amazon",
+  "date": "2026-12-26T10:59:26.896593+00:00"
+ },
+ {
   "id": "radar:56721fc79c3a7eab",
   "kind": "radar",
   "niche": "giochi",
