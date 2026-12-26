@@ -1,5 +1,23 @@
 [
  {
+  "id": "radar:75173b14faca6904",
+  "kind": "radar",
+  "niche": "giochi",
+  "title": "Il peluche Mattel Grogu è al minimo di sempre, 24,52€ per i fan di Star Wars",
+  "url": "https://www.spaziogames.it/articoli/il-peluche-mattel-grogu-e-al-minimo-di-sempre-2452eur-per-i-fan-di-star-wars",
+  "source": "SpazioGames",
+  "date": "2026-12-26T16:33:00+01:00"
+ },
+ {
+  "id": "radar:b34578c86685e748",
+  "kind": "radar",
+  "niche": "costruzioni",
+  "title": "LEGO DC Batmobile a 27€, la costruisci e la sblocchi anche nel videogioco",
+  "url": "https://www.spaziogames.it/articoli/lego-dc-batmobile-a-27eur-la-costruisci-e-la-sblocchi-anche-nel-videogioco",
+  "source": "SpazioGames",
+  "date": "2026-12-26T18:33:00+01:00"
+ },
+ {
   "id": "asin:1409542319",
   "kind": "amazon",
   "niche": "libri",
