@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:dc20c4ed566911ce",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "The Last of Us Part I al 64% in meno, solo 21€ per sopravvivere con Joel ed Ellie",
+  "url": "https://www.spaziogames.it/offerte/the-last-of-us-part-i-al-64-in-meno-solo-21eur-per-sopravvivere-con-joel-ed-ellie",
+  "source": "SpazioGames",
+  "date": "2026-12-26T21:36:00+01:00"
+ },
+ {
+  "id": "radar:b801c1ecb4bb77a4",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "MacBook Pro M6 a 1.999€, il minimo di sempre per lavorare in mobilità",
+  "url": "https://www.tomshw.it/hardware/macbook-pro-m6-a-1999eur-il-minimo-di-sempre-per-lavorare-in-mobilita",
+  "source": "Tom's Hardware",
+  "date": "2026-12-26T21:47:00+01:00"
+ },
+ {
+  "id": "radar:aad6133dba23e470",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Escape from Tarkov a 40€, il bottino conta solo se torni vivo",
+  "url": "https://www.spaziogames.it/offerte/escape-from-tarkov-a-40eur-il-bottino-conta-solo-se-torni-vivo",
+  "source": "SpazioGames",
+  "date": "2026-12-27T11:38:00+01:00"
+ },
+ {
+  "id": "radar:222af4d7cb0b18f8",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Lenovo Duet da 379€ a 299€, tablet e notebook per studiare con tastiera inclusa",
+  "url": "https://www.tomshw.it/hardware/lenovo-duet-da-379eur-a-299eur-tablet-e-notebook-per-studiare-con-tastiera-inclusa",
+  "source": "Tom's Hardware",
+  "date": "2026-12-27T12:18:00+01:00"
+ },
+ {
   "id": "radar:5ad7adb75d9f7374",
   "kind": "radar",
   "niche": "hardware",
@@ -1324,42 +1360,5 @@
   "url": "https://www.tomshw.it/altro/fori-e-avviti-con-dewalt-18v-xr-un-kit-completo-a-33986eur",
   "source": "Tom's Hardware",
   "date": "2026-12-05T19:19:00+01:00"
- },
- {
-  "id": "radar:02bf5c6ad2c47b3a",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "Monster Hunter Wilds, con il -44% la caccia in compagnia costa solo 23€",
-  "url": "https://www.spaziogames.it/offerte/monster-hunter-wilds-con-il-44-la-caccia-in-compagnia-costa-solo-23eur",
-  "source": "SpazioGames",
-  "date": "2026-12-05T21:37:00+01:00"
- },
- {
-  "id": "radar:07aeed6d66dc5c4a",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "Euro Truck Simulator 2, camion e consegne a soli 10€ con il -50%",
-  "url": "https://www.spaziogames.it/offerte/euro-truck-simulator-2-camion-e-consegne-a-soli-10eur-con-il-50",
-  "source": "SpazioGames",
-  "date": "2026-12-05T11:37:00+01:00"
- },
- {
-  "id": "radar:8c6701047e2c8e3c",
-  "kind": "radar",
-  "niche": "fai-da-te",
-  "title": "Il Bosch Professional da 215 Nm costa 109,16€ e completa il tuo kit 18V",
-  "url": "https://www.tomshw.it/altro/il-bosch-professional-da-215-nm-costa-10916eur-e-completa-il-tuo-kit-18v",
-  "source": "Tom's Hardware",
-  "date": "2026-12-05T12:18:00+01:00"
- },
- {
-  "id": "asin:B0BZ5KJDFN",
-  "kind": "amazon",
-  "niche": "gaming",
-  "title": "Konix Pac-Man - tappetino mouse gaming 32x27 cm",
-  "note": "Superficie in silicone ultrasottile per il mouse",
-  "url": "https://www.amazon.it/dp/B0BZ5KJDFN?tag=hurricanetech-21",
-  "source": "Amazon",
-  "date": "2026-12-05T16:05:23.171310+00:00"
  }
 ]
