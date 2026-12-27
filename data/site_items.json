@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:46033e51a3b488de",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Ready or Not, -71% e soli 14€ per fare irruzione con la squadra SWAT",
+  "url": "https://www.spaziogames.it/offerte/ready-or-not-71-e-soli-14eur-per-fare-irruzione-con-la-squadra-swat",
+  "source": "SpazioGames",
+  "date": "2026-12-27T17:37:00+01:00"
+ },
+ {
+  "id": "radar:ef97df43f280edcf",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Jackery Explorer 1000 Plus v2 a 799€: il backup per PC, router e campeggio",
+  "url": "https://www.tomshw.it/altro/jackery-explorer-1000-plus-v2-a-799eur-il-backup-per-pc-router-e-campeggio",
+  "source": "Tom's Hardware",
+  "date": "2026-12-27T19:48:00+01:00"
+ },
+ {
+  "id": "radar:140d561883b55585",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Giochi e crei con HP HyperX OMEN 16, ora a 1.299,99€ con RTX 5060",
+  "url": "https://www.spaziogames.it/articoli/giochi-e-crei-con-hp-hyperx-omen-16-ora-a-129999eur-con-rtx-5060",
+  "source": "SpazioGames",
+  "date": "2026-12-27T20:02:00+01:00"
+ },
+ {
+  "id": "radar:4a0a9a8ef26f77d0",
+  "kind": "radar",
+  "niche": "domotica",
+  "title": "Luci e tapparelle dal telefono: due Shelly 2 PM Gen 3 a 40,18€",
+  "url": "https://www.tomshw.it/altro/luci-e-tapparelle-dal-telefono-due-shelly-2-pm-gen-3-a-4018eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-27T21:18:00+01:00"
+ },
+ {
   "id": "radar:dc20c4ed566911ce",
   "kind": "radar",
   "niche": "gaming",
@@ -1324,41 +1360,5 @@
   "url": "https://www.tomshw.it/altro/dji-power-1000-v2-include-il-pannello-a-857eur-e-alimenta-anche-gli-utensili",
   "source": "Tom's Hardware",
   "date": "2026-12-06T14:18:00+01:00"
- },
- {
-  "id": "radar:8a8b9e4245393c83",
-  "kind": "radar",
-  "niche": "fai-da-te",
-  "title": "Bosch GSR 12V-15, due batterie e 39 accessori a 140€ per iniziare attrezzati",
-  "url": "https://www.tomshw.it/altro/bosch-gsr-12v-15-due-batterie-e-39-accessori-a-140eur-per-iniziare-attrezzati",
-  "source": "Tom's Hardware",
-  "date": "2026-12-06T16:18:00+01:00"
- },
- {
-  "id": "radar:4c68c8fe42c20cc1",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "Pragmata a soli 37€ mette insieme spari, hacking e una fuga dalla Luna",
-  "url": "https://www.spaziogames.it/offerte/pragmata-a-soli-37eur-mette-insieme-spari-hacking-e-una-fuga-dalla-luna",
-  "source": "SpazioGames",
-  "date": "2026-12-05T17:37:00+01:00"
- },
- {
-  "id": "radar:7fd08b33874be28a",
-  "kind": "radar",
-  "niche": "fai-da-te",
-  "title": "L’aspirapolvere Bosch senza sacco costa 100,81€ e si ripone anche in poco spazio",
-  "url": "https://www.tomshw.it/altro/laspirapolvere-bosch-senza-sacco-costa-10081eur-e-si-ripone-anche-in-poco-spazio",
-  "source": "Tom's Hardware",
-  "date": "2026-12-05T18:18:00+01:00"
- },
- {
-  "id": "radar:81b2b776b1d8cdf8",
-  "kind": "radar",
-  "niche": "fai-da-te",
-  "title": "Fori e avviti con DEWALT 18V XR, un kit completo a 339,86€",
-  "url": "https://www.tomshw.it/altro/fori-e-avviti-con-dewalt-18v-xr-un-kit-completo-a-33986eur",
-  "source": "Tom's Hardware",
-  "date": "2026-12-05T19:19:00+01:00"
  }
 ]
