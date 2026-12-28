@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:77fa1d3dbcb9b551",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Turtle Beach Afterglow Wave, più comandi su Xbox e PC a 34,99€",
+  "url": "https://www.spaziogames.it/articoli/turtle-beach-afterglow-wave-piu-comandi-su-xbox-e-pc-a-3499eur",
+  "source": "SpazioGames",
+  "date": "2026-12-28T14:02:00+01:00"
+ },
+ {
+  "id": "radar:59790fd4fe07389c",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Turtle Beach Stealth Pivot a 98,92€, cambia comandi per i picchiaduro",
+  "url": "https://www.tomshw.it/videogioco/turtle-beach-stealth-pivot-a-9892eur-cambia-comandi-per-i-picchiaduro",
+  "source": "Tom's Hardware",
+  "date": "2026-12-28T14:17:00+01:00"
+ },
+ {
+  "id": "radar:0844307f4026894b",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Migliori offerte del 28 dicembre: Kindle da 106, Xiaomi Robot a 303 e TV OLED Sony in sconto",
+  "url": "https://www.hdblog.it/amazon/offerte/n681420/migliori-offerte-28-dicembre-2026-/",
+  "source": "HDblog",
+  "date": "2026-12-28T14:45:00+02:00"
+ },
+ {
+  "id": "radar:5127c2c503ad7423",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Logitech G203 al -41%, un mouse da personalizzare a soli 20,49€",
+  "url": "https://www.spaziogames.it/articoli/logitech-g203-al-41-un-mouse-da-personalizzare-a-soli-2049eur",
+  "source": "SpazioGames",
+  "date": "2026-12-28T16:02:00+01:00"
+ },
+ {
   "id": "radar:46033e51a3b488de",
   "kind": "radar",
   "niche": "gaming",
@@ -1324,41 +1360,5 @@
   "url": "https://www.tomshw.it/hardware/creality-k2-pro-combo-a-749eur-prototipi-grandi-e-stampa-3d-multicolore",
   "source": "Tom's Hardware",
   "date": "2026-12-06T21:18:00+01:00"
- },
- {
-  "id": "radar:78aacb5506c5b44e",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "Marvel's Spider-Man 2, azione in solitaria al 50% in meno e a soli 30€",
-  "url": "https://www.spaziogames.it/offerte/marvels-spider-man-2-azione-in-solitaria-al-50-in-meno-e-a-soli-30eur",
-  "source": "SpazioGames",
-  "date": "2026-12-06T21:37:00+01:00"
- },
- {
-  "id": "radar:c994477518113024",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "Turtle Beach Recon 70 a soli 24,99€: chat su PC, Xbox e PlayStation",
-  "url": "https://www.tomshw.it/hardware/turtle-beach-recon-70-a-soli-2499eur-chat-su-pc-xbox-e-playstation",
-  "source": "Tom's Hardware",
-  "date": "2026-12-06T12:19:00+01:00"
- },
- {
-  "id": "radar:eb6cc146811cc28b",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "Corsair MP600 CORE XT, più spazio ai giochi con 1 TB e il 33% di sconto",
-  "url": "https://www.spaziogames.it/offerte/corsair-mp600-core-xt-piu-spazio-ai-giochi-con-1-tb-e-il-33-di-sconto",
-  "source": "SpazioGames",
-  "date": "2026-12-06T13:07:00+01:00"
- },
- {
-  "id": "radar:588fafc4bbcee8e7",
-  "kind": "radar",
-  "niche": "fai-da-te",
-  "title": "DJI Power 1000 V2 include il pannello a 857€ e alimenta anche gli utensili",
-  "url": "https://www.tomshw.it/altro/dji-power-1000-v2-include-il-pannello-a-857eur-e-alimenta-anche-gli-utensili",
-  "source": "Tom's Hardware",
-  "date": "2026-12-06T14:18:00+01:00"
  }
 ]
