@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:48b907692e96740f",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Migliori offerte Instant Gaming della settimana (28 dicembre 2026): sconti fino al 80%",
+  "url": "https://www.spaziogames.it/offerte/le-top-offerte-della-settimana-su-instant-gaming",
+  "source": "SpazioGames",
+  "date": "2026-12-29T10:22:00+01:00"
+ },
+ {
+  "id": "radar:61fe118a18a25566",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "The Sims 4 Vita Ecologica a soli 10€, ricicli e cambi il quartiere",
+  "url": "https://www.spaziogames.it/offerte/the-sims-4-vita-ecologica-a-soli-10eur-ricicli-e-cambi-il-quartiere",
+  "source": "SpazioGames",
+  "date": "2026-12-29T11:39:00+01:00"
+ },
+ {
+  "id": "radar:440a7e68b7c20e8a",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Logitech G G321 LIGHTSPEED a 47€, giochi e parli senza cavo",
+  "url": "https://www.spaziogames.it/offerte/logitech-g-g321-lightspeed-a-47eur-giochi-e-parli-senza-cavo",
+  "source": "SpazioGames",
+  "date": "2026-12-29T13:07:00+01:00"
+ },
+ {
+  "id": "radar:139123057eab9501",
+  "kind": "radar",
+  "niche": "nas",
+  "title": "WD Elements 4TB sotto i 200€, foto e video da portare sempre con te",
+  "url": "https://www.tomshw.it/hardware/wd-elements-4tb-sotto-i-200eur-foto-e-video-da-portare-sempre-con-te",
+  "source": "Tom's Hardware",
+  "date": "2026-12-29T14:18:00+01:00"
+ },
+ {
   "id": "radar:f08eb479d6effdd2",
   "kind": "radar",
   "niche": "maker",
@@ -1324,41 +1360,5 @@
   "url": "https://www.tomshw.it/hardware/radxa-cm-a7-sfida-raspberry-pi-cm5-puoi-riusare-la-scheda-io",
   "source": "Tom's Hardware",
   "date": "2026-12-07T20:20:00+01:00"
- },
- {
-  "id": "radar:70231d43f277b179",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "The Sims 4 Cani & Gatti al -69%, curi e cresci gli animali a soli 12€",
-  "url": "https://www.spaziogames.it/offerte/the-sims-4-cani-gatti-al-69-curi-e-cresci-gli-animali-a-soli-12eur",
-  "source": "SpazioGames",
-  "date": "2026-12-07T21:38:00+01:00"
- },
- {
-  "id": "radar:d4aa89921dcecefc",
-  "kind": "radar",
-  "niche": "nas",
-  "title": "UGREEN NASync DH4300 Plus da 439,99€ a 309,99€: foto e video senza canone",
-  "url": "https://www.tomshw.it/hardware/ugreen-nasync-dh4300-plus-da-43999eur-a-30999eur-foto-e-video-senza-canone",
-  "source": "Tom's Hardware",
-  "date": "2026-12-07T16:18:00+01:00"
- },
- {
-  "id": "radar:90adc575ab1949e4",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "Assetto Corsa Rally al 40% in meno, a soli 18€ metti alla prova la tua guida",
-  "url": "https://www.spaziogames.it/offerte/assetto-corsa-rally-al-40-in-meno-a-soli-18eur-metti-alla-prova-la-tua-guida",
-  "source": "SpazioGames",
-  "date": "2026-12-07T17:38:00+01:00"
- },
- {
-  "id": "radar:ad9fdba07caff61b",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "Logitech G213 + G203 al -49%, tastiera e mouse per giocare a soli 53,73€",
-  "url": "https://www.tomshw.it/hardware/logitech-g213-g203-al-49-tastiera-e-mouse-per-giocare-a-soli-5373eur",
-  "source": "Tom's Hardware",
-  "date": "2026-12-07T18:18:00+01:00"
  }
 ]
