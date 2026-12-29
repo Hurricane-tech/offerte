@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:f08eb479d6effdd2",
+  "kind": "radar",
+  "niche": "maker",
+  "title": "Filma anche al crepuscolo con GoPro MISSION 1, ora a 520€",
+  "url": "https://www.tomshw.it/altro/filma-anche-al-crepuscolo-con-gopro-mission-1-ora-a-520eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-28T18:18:00+01:00"
+ },
+ {
+  "id": "radar:64526bca2f80f90b",
+  "kind": "radar",
+  "niche": "maker",
+  "title": "Fino a 120 km con ENGWE P275 SE, la bici da pendolare sotto i 1.000€",
+  "url": "https://www.tomshw.it/automotive/fino-a-120-km-con-engwe-p275-se-la-bici-da-pendolare-sotto-i-1000eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-28T19:18:00+01:00"
+ },
+ {
+  "id": "radar:6939df8ffd5029de",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "Fori e avviti con DeWalt, due utensili e due batterie a 311,21€",
+  "url": "https://www.tomshw.it/altro/fori-e-avviti-con-dewalt-due-utensili-e-due-batterie-a-31121eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-28T20:48:00+01:00"
+ },
+ {
+  "id": "radar:729e61aee5b4ad10",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "The Sims 4 Vita da Liceali, -69%: a soli 12€ scegli chi invitare al ballo",
+  "url": "https://www.spaziogames.it/offerte/the-sims-4-vita-da-liceali-69-a-soli-12eur-scegli-chi-invitare-al-ballo",
+  "source": "SpazioGames",
+  "date": "2026-12-28T21:38:00+01:00"
+ },
+ {
   "id": "radar:77fa1d3dbcb9b551",
   "kind": "radar",
   "niche": "gaming",
@@ -1324,41 +1360,5 @@
   "url": "https://www.tomshw.it/hardware/logitech-g213-g203-al-49-tastiera-e-mouse-per-giocare-a-soli-5373eur",
   "source": "Tom's Hardware",
   "date": "2026-12-07T18:18:00+01:00"
- },
- {
-  "id": "radar:3ebcdb73939ae366",
-  "kind": "radar",
-  "niche": "domotica",
-  "title": "SONOFF Dongle Plus costa 21,67€ e porta Zigbee su Home Assistant",
-  "url": "https://www.tomshw.it/altro/sonoff-dongle-plus-costa-2167eur-e-porta-zigbee-su-home-assistant",
-  "source": "Tom's Hardware",
-  "date": "2026-12-07T19:18:00+01:00"
- },
- {
-  "id": "radar:bcc224cfd2e24990",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "Insta360 Link 2 ti segue mentre presenti, in 4K a 169€",
-  "url": "https://www.tomshw.it/altro/insta360-link-2-ti-segue-mentre-presenti-in-4k-a-169eur",
-  "source": "Tom's Hardware",
-  "date": "2026-12-06T19:18:00+01:00"
- },
- {
-  "id": "radar:41e9e24ea049cc70",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "Corsair K55 CORE RGB, giochi e scrivi con tasti silenziosi a 39,99€",
-  "url": "https://www.spaziogames.it/articoli/corsair-k55-core-rgb-giochi-e-scrivi-con-tasti-silenziosi-a-3999eur",
-  "source": "SpazioGames",
-  "date": "2026-12-06T20:32:00+01:00"
- },
- {
-  "id": "radar:554beca1b6665b01",
-  "kind": "radar",
-  "niche": "maker",
-  "title": "Creality K2 Pro Combo a 749€, prototipi grandi e stampa 3D multicolore",
-  "url": "https://www.tomshw.it/hardware/creality-k2-pro-combo-a-749eur-prototipi-grandi-e-stampa-3d-multicolore",
-  "source": "Tom's Hardware",
-  "date": "2026-12-06T21:18:00+01:00"
  }
 ]
