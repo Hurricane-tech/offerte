@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:89bf6887dbc5eaf0",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "Bosch Serie 6 cuoce senza preriscaldare, fino a 5 porzioni a 123,54€",
+  "url": "https://www.tomshw.it/altro/bosch-serie-6-cuoce-senza-preriscaldare-fino-a-5-porzioni-a-12354eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-30T17:47:00+01:00"
+ },
+ {
+  "id": "radar:8a3c0a98803c84b1",
+  "kind": "radar",
+  "niche": "domotica",
+  "title": "Tapo C51A vede a colori anche di notte, ora a 34,99€",
+  "url": "https://www.tomshw.it/altro/tapo-c51a-vede-a-colori-anche-di-notte-ora-a-3499eur",
+  "source": "Tom's Hardware",
+  "date": "2026-12-30T19:18:00+01:00"
+ },
+ {
+  "id": "radar:03b0f510d1ffb09b",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "EZVIZ EP7 a 299,99€ con pannello solare, senza cavi tra monitor e ingresso",
+  "url": "https://www.tomshw.it/altro/ezviz-ep7-a-29999eur-con-pannello-solare-senza-cavi-tra-monitor-e-ingresso",
+  "source": "Tom's Hardware",
+  "date": "2026-12-30T20:48:00+01:00"
+ },
+ {
+  "id": "radar:53d9680c00d8892b",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "The Sims 4 Vita sull'Isola, i tropici a soli 12€ con il 71% di sconto",
+  "url": "https://www.spaziogames.it/offerte/the-sims-4-vita-sullisola-i-tropici-a-soli-12eur-con-il-71-di-sconto",
+  "source": "SpazioGames",
+  "date": "2026-12-30T21:37:00+01:00"
+ },
+ {
   "id": "radar:e3ad69d09a2e1d0f",
   "kind": "radar",
   "niche": "gaming",
@@ -1324,41 +1360,5 @@
   "url": "https://www.spaziogames.it/articoli/aoc-qd-oled-da-27-pollici-a-379eur-neri-profondi-e-280-hz-per-gli-fps",
   "source": "SpazioGames",
   "date": "2026-12-09T22:02:00+01:00"
- },
- {
-  "id": "radar:44412fd6f8777407",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "Assetto Corsa Evo, bastano 26€ per correre da soli o contro altri piloti",
-  "url": "https://www.spaziogames.it/offerte/assetto-corsa-evo-bastano-26eur-per-correre-da-soli-o-contro-altri-piloti",
-  "source": "SpazioGames",
-  "date": "2026-12-09T17:38:00+01:00"
- },
- {
-  "id": "radar:465e766ce9d1a8af",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "Logitech G923 a 244,79€, il minimo di sempre per volante, pedali e cuffie",
-  "url": "https://www.tomshw.it/videogioco/logitech-g923-a-24479eur-il-minimo-di-sempre-per-volante-pedali-e-cuffie",
-  "source": "Tom's Hardware",
-  "date": "2026-12-09T18:18:00+01:00"
- },
- {
-  "id": "radar:6a9633b2e0c12691",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "Tre sensori Aqara a 45,59€ per automatizzare ventilatori e umidificatori",
-  "url": "https://www.tomshw.it/altro/tre-sensori-aqara-a-4559eur-per-automatizzare-ventilatori-e-umidificatori",
-  "source": "Tom's Hardware",
-  "date": "2026-12-09T19:17:00+01:00"
- },
- {
-  "id": "radar:d92e4a848b33b332",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "ASUS ROG Strix Impact III Wireless, fino a 618 ore senza cavi a 60,96€",
-  "url": "https://www.spaziogames.it/articoli/asus-rog-strix-impact-iii-wireless-fino-a-618-ore-senza-cavi-a-6096eur",
-  "source": "SpazioGames",
-  "date": "2026-12-09T20:02:00+01:00"
  }
 ]
