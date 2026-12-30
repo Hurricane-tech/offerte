@@ -1,5 +1,32 @@
 [
  {
+  "id": "radar:e3ad69d09a2e1d0f",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "DayZ Frostline Edition, -41%: a soli 44€ il cibo va trovato e pure scongelato",
+  "url": "https://www.spaziogames.it/offerte/dayz-frostline-edition-41-a-soli-44eur-il-cibo-va-trovato-e-pure-scongelato",
+  "source": "SpazioGames",
+  "date": "2026-12-30T11:38:00+01:00"
+ },
+ {
+  "id": "radar:233e92f640b4c927",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "DEWALT XR 18V, due batterie a 179,90€ per lavorare con meno interruzioni",
+  "url": "https://www.tomshw.it/altro/dewalt-xr-18v-due-batterie-a-17990eur-per-lavorare-con-meno-interruzioni",
+  "source": "Tom's Hardware",
+  "date": "2026-12-30T12:48:00+01:00"
+ },
+ {
+  "id": "radar:5b9927de691b1116",
+  "kind": "radar",
+  "niche": "maker",
+  "title": "Shelly BLU Door/Window a soli 15,90€ per sapere quando aprono le finestre",
+  "url": "https://www.tomshw.it/altro/shelly-blu-doorwindow-a-soli-1590eur-per-sapere-quando-aprono-le-finestre",
+  "source": "Tom's Hardware",
+  "date": "2026-12-30T13:18:00+01:00"
+ },
+ {
   "id": "radar:9e121a0cfba80c08",
   "kind": "radar",
   "niche": "gaming",
@@ -1333,32 +1360,5 @@
   "url": "https://www.spaziogames.it/articoli/asus-rog-strix-impact-iii-wireless-fino-a-618-ore-senza-cavi-a-6096eur",
   "source": "SpazioGames",
   "date": "2026-12-09T20:02:00+01:00"
- },
- {
-  "id": "radar:2b69153e94621fe8",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "SteelSeries Apex Pro TKL Wireless Gen 3 a 246€, più controllo negli FPS",
-  "url": "https://www.tomshw.it/hardware/steelseries-apex-pro-tkl-wireless-gen-3-a-246eur-piu-controllo-negli-fps",
-  "source": "Tom's Hardware",
-  "date": "2026-12-08T19:48:00+01:00"
- },
- {
-  "id": "radar:b8ff95ba93e93577",
-  "kind": "radar",
-  "niche": "maker",
-  "title": "Anycubic Photon P1 a 499,99€, il minimo di sempre per chi stampa miniature",
-  "url": "https://www.tomshw.it/hardware/anycubic-photon-p1-a-49999eur-il-minimo-di-sempre-per-chi-stampa-miniature",
-  "source": "Tom's Hardware",
-  "date": "2026-12-08T20:48:00+01:00"
- },
- {
-  "id": "radar:2a8a499ed4cf026c",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "Hearts of Iron IV al -78%: a soli 13€ decidi cosa produrre e dove attaccare",
-  "url": "https://www.spaziogames.it/offerte/hearts-of-iron-iv-al-78-a-soli-13eur-decidi-cosa-produrre-e-dove-attaccare",
-  "source": "SpazioGames",
-  "date": "2026-12-08T21:38:00+01:00"
  }
 ]
