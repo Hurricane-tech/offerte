@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:31ef7b51c0557d0e",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Router gaming TP-Link Wi-Fi 7 sotto i 200€, banda dedicata ai giochi",
+  "url": "https://www.spaziogames.it/articoli/router-gaming-tp-link-wi-fi-7-sotto-i-200eur-banda-dedicata-ai-giochi",
+  "source": "SpazioGames",
+  "date": "2026-12-31T10:02:00+01:00"
+ },
+ {
+  "id": "radar:03815a68c6b9b7c7",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "The Sims 4 Vita in Città al -69%, bastano 12€ per vivere tra vicini e festival",
+  "url": "https://www.spaziogames.it/offerte/the-sims-4-vita-in-citta-al-69-bastano-12eur-per-vivere-tra-vicini-e-festival",
+  "source": "SpazioGames",
+  "date": "2026-12-31T11:37:00+01:00"
+ },
+ {
+  "id": "radar:d40dc0ac78a4444b",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Logitech G213 + G432 al -50%, tastiera e cuffie insieme per 79,98€",
+  "url": "https://www.spaziogames.it/articoli/logitech-g213-g432-al-50-tastiera-e-cuffie-insieme-per-7998eur",
+  "source": "SpazioGames",
+  "date": "2026-12-31T12:32:00+01:00"
+ },
+ {
+  "id": "radar:cac6a3bf72897811",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "MSI MAG A850GL a 113,38€: 850W e solo i cavi che servono al tuo PC",
+  "url": "https://www.spaziogames.it/articoli/msi-mag-a850gl-a-11338eur-850w-e-solo-i-cavi-che-servono-al-tuo-pc",
+  "source": "SpazioGames",
+  "date": "2026-12-31T14:03:00+01:00"
+ },
+ {
   "id": "radar:89bf6887dbc5eaf0",
   "kind": "radar",
   "niche": "fai-da-te",
@@ -1324,41 +1360,5 @@
   "url": "https://www.tomshw.it/business/leuropa-scende-sotto-il-30-della-produzione-mondiale-di-macchine-utensili",
   "source": "Tom's Hardware",
   "date": "2026-12-10T20:37:58+01:00"
- },
- {
-  "id": "radar:da9e0a8a591292a7",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "Disney Dreamlight Valley al -52%: a soli 25€ vivi con Pooh in Honeyglow Woods",
-  "url": "https://www.spaziogames.it/offerte/disney-dreamlight-valley-al-52-a-soli-25eur-vivi-con-pooh-in-honeyglow-woods",
-  "source": "SpazioGames",
-  "date": "2026-12-10T21:39:00+01:00"
- },
- {
-  "id": "radar:3e46134382d581a6",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "Logitech MK950 passa tra tre dispositivi e costa 70,49€ con mouse incluso",
-  "url": "https://www.spaziogames.it/articoli/logitech-mk950-passa-tra-tre-dispositivi-e-costa-7049eur-con-mouse-incluso",
-  "source": "SpazioGames",
-  "date": "2026-12-10T22:03:00+01:00"
- },
- {
-  "id": "radar:fce3087a9cc1ec52",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "Marathon al -64% porta la fantascienza di Bungie a soli 14€",
-  "url": "https://www.spaziogames.it/offerte/marathon-al-64-porta-la-fantascienza-di-bungie-a-soli-14eur",
-  "source": "SpazioGames",
-  "date": "2026-12-09T21:38:00+01:00"
- },
- {
-  "id": "radar:8dcdddb43ef567b5",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "AOC QD-OLED da 27 pollici a 379€, neri profondi e 280 Hz per gli FPS",
-  "url": "https://www.spaziogames.it/articoli/aoc-qd-oled-da-27-pollici-a-379eur-neri-profondi-e-280-hz-per-gli-fps",
-  "source": "SpazioGames",
-  "date": "2026-12-09T22:02:00+01:00"
  }
 ]
