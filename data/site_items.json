@@ -1,5 +1,41 @@
 [
  {
+  "id": "radar:bb4a88595d519a11",
+  "kind": "radar",
+  "niche": "hardware",
+  "title": "Trust Fyda, un solo mouse per PC e tablet a soli 16,90€",
+  "url": "https://www.tomshw.it/hardware/trust-fyda-un-solo-mouse-per-pc-e-tablet-a-soli-1690eur",
+  "source": "Tom's Hardware",
+  "date": "2027-01-01T19:47:00+01:00"
+ },
+ {
+  "id": "radar:16d898fa084bb404",
+  "kind": "radar",
+  "niche": "fai-da-te",
+  "title": "Con Bosch GO 3 dosi la forza sulle viti delicate, kit con 8 bit a 81,99€",
+  "url": "https://www.tomshw.it/altro/con-bosch-go-3-dosi-la-forza-sulle-viti-delicate-kit-con-8-bit-a-8199eur",
+  "source": "Tom's Hardware",
+  "date": "2027-01-01T20:48:00+01:00"
+ },
+ {
+  "id": "radar:921b86357628f119",
+  "kind": "radar",
+  "niche": "gaming",
+  "title": "Assetto Corsa Evo al 46% in meno, a soli 22€ si corre da soli o in compagnia",
+  "url": "https://www.spaziogames.it/offerte/assetto-corsa-evo-al-46-in-meno-a-soli-22eur-si-corre-da-soli-o-in-compagnia",
+  "source": "SpazioGames",
+  "date": "2027-01-01T21:37:00+01:00"
+ },
+ {
+  "id": "radar:f3bc3af33f834410",
+  "kind": "radar",
+  "niche": "nas",
+  "title": "UGREEN NASync DH2300 con UPS a 274,03€ per proteggere i file dai blackout",
+  "url": "https://www.tomshw.it/hardware/ugreen-nasync-dh2300-con-ups-a-27403eur-per-proteggere-i-file-dai-blackout",
+  "source": "Tom's Hardware",
+  "date": "2027-01-01T22:18:00+01:00"
+ },
+ {
   "id": "radar:f57e37636b714f19",
   "kind": "radar",
   "niche": "gaming",
@@ -1324,41 +1360,5 @@
   "url": "https://www.spaziogames.it/articoli/con-8bitdo-lite-2-giochi-senza-fili-su-switch-e-android-a-3499eur",
   "source": "SpazioGames",
   "date": "2026-12-12T18:03:00+01:00"
- },
- {
-  "id": "radar:3ed56751ab73dcee",
-  "kind": "radar",
-  "niche": "nas",
-  "title": "Arlo SmartHub salva i video su USB e costa 84,99€ su Amazon",
-  "url": "https://www.tomshw.it/altro/arlo-smarthub-salva-i-video-su-usb-e-costa-8499eur-su-amazon",
-  "source": "Tom's Hardware",
-  "date": "2026-12-12T19:18:00+01:00"
- },
- {
-  "id": "radar:eacae6fd627e4b7c",
-  "kind": "radar",
-  "niche": "gaming",
-  "title": "The Witcher 3 scontatissimo al 71%, esplori un mondo fantasy in solitaria",
-  "url": "https://www.spaziogames.it/offerte/the-witcher-3-scontatissimo-al-71-esplori-un-mondo-fantasy-in-solitaria",
-  "source": "SpazioGames",
-  "date": "2026-12-12T21:39:00+01:00"
- },
- {
-  "id": "radar:1c3291487ff4803e",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "Logitech G413 SE al -44%: una meccanica da gaming a soli 44,59€",
-  "url": "https://www.spaziogames.it/articoli/logitech-g413-se-al-44-una-meccanica-da-gaming-a-soli-4459eur",
-  "source": "SpazioGames",
-  "date": "2026-12-12T22:02:00+01:00"
- },
- {
-  "id": "radar:b7dd7b7e66058c5b",
-  "kind": "radar",
-  "niche": "hardware",
-  "title": "AMD Ryzen 9 9900X in offerta: 318,91€ per 12 core",
-  "url": "https://www.tomshw.it/offerte/amd-ryzen-9-9900x-in-offerta-31891eur-per-12-core",
-  "source": "Tom's Hardware",
-  "date": "2026-12-12T08:46:52+01:00"
  }
 ]
